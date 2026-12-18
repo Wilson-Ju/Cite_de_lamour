@@ -133,7 +133,7 @@ body[class*="page-"] .department-leaders .section-title-large {
     height: auto !important;
     min-height: 0 !important;
     margin: 0 auto !important;
-    border-radius: 1rem;
+    border-radius: 0;
     order: 1;
     animation: none !important;
     transform: none !important;

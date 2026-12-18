@@ -8,11 +8,6 @@ export function navigateCarousel(type, direction) {
         const maxIndex = Math.max(0, eventsCount - state.itemsPerView);
         state.currentEventsIndex = Math.max(0, Math.min(maxIndex, state.currentEventsIndex + direction));
         updateCarouselPosition('events');
-    } else if (type === 'departments') {
-        const departmentsCount = (state.departmentsData && state.departmentsData.length > 0) ? state.departmentsData.length : 1;
-        const maxIndex = Math.max(0, departmentsCount - 1);
-        state.currentDeptsIndex = Math.max(0, Math.min(maxIndex, state.currentDeptsIndex + direction));
-        updateCarouselPosition('departments');
     } else if (type === 'programs') {
         const programsCount = (state.programsData && state.programsData.length > 0) ? state.programsData.length : 1;
         const maxIndex = Math.max(0, programsCount - 1);
@@ -39,34 +34,6 @@ export function updateCarouselPosition(type) {
         
         carousel.style.transform = `translateX(-${offset}px)`;
 
-        // Update button states
-        updateCarouselButtons(type);
-    } else if (type === 'departments') {
-        const grid = document.getElementById('departmentsGrid');
-        if (!grid) return;
-        
-        // Sur mobile (< 769px), utiliser le scroll pour centrer l'élément
-        if (window.innerWidth < 769) {
-            const cards = grid.querySelectorAll('.dept-card, .dept-card-link');
-            if (cards.length > 0 && state.currentDeptsIndex < cards.length) {
-                const card = cards[state.currentDeptsIndex];
-                const cardRect = card.getBoundingClientRect();
-                const gridRect = grid.getBoundingClientRect();
-                const cardWidth = card.offsetWidth;
-                const gap = 24; // 1.5rem = 24px
-                const containerWidth = grid.offsetWidth;
-                
-                // Calculer la position de scroll pour centrer la carte
-                const cardLeft = card.offsetLeft;
-                const scrollPosition = cardLeft - (containerWidth / 2) + (cardWidth / 2);
-                
-                grid.scrollTo({
-                    left: Math.max(0, scrollPosition),
-                    behavior: 'smooth'
-                });
-            }
-        }
-        
         // Update button states
         updateCarouselButtons(type);
     } else if (type === 'programs') {
@@ -132,55 +99,6 @@ export function updateCarouselButtons(type) {
             nextBtn.style.display = 'flex';
             nextBtn.style.opacity = currentIndex >= maxIndex ? '0.5' : '1';
             nextBtn.style.cursor = currentIndex >= maxIndex ? 'not-allowed' : 'pointer';
-        }
-    } else if (type === 'departments') {
-        // Only show buttons on mobile (< 769px)
-        if (window.innerWidth >= 769) {
-            const prevBtn = document.getElementById('departmentsPrev');
-            const nextBtn = document.getElementById('departmentsNext');
-            if (prevBtn) prevBtn.style.display = 'none';
-            if (nextBtn) nextBtn.style.display = 'none';
-            return;
-        }
-        
-        const departmentsCount = (state.departmentsData && state.departmentsData.length > 0) ? state.departmentsData.length : 1;
-        
-        if (departmentsCount <= 1) {
-            const prevBtn = document.getElementById('departmentsPrev');
-            const nextBtn = document.getElementById('departmentsNext');
-            if (prevBtn) prevBtn.style.display = 'none';
-            if (nextBtn) nextBtn.style.display = 'none';
-            return;
-        }
-
-        const currentIndex = state.currentDeptsIndex;
-        const maxIndex = Math.max(0, departmentsCount - 1);
-
-        const prevBtn = document.getElementById('departmentsPrev');
-        const nextBtn = document.getElementById('departmentsNext');
-
-        if (prevBtn) {
-            prevBtn.style.display = 'flex';
-            prevBtn.style.opacity = currentIndex === 0 ? '0.75' : '1';
-            prevBtn.style.cursor = currentIndex === 0 ? 'not-allowed' : 'pointer';
-            prevBtn.disabled = currentIndex === 0;
-            if (currentIndex === 0) {
-                prevBtn.style.pointerEvents = 'none';
-            } else {
-                prevBtn.style.pointerEvents = 'auto';
-            }
-        }
-
-        if (nextBtn) {
-            nextBtn.style.display = 'flex';
-            nextBtn.style.opacity = currentIndex >= maxIndex ? '0.75' : '1';
-            nextBtn.style.cursor = currentIndex >= maxIndex ? 'not-allowed' : 'pointer';
-            nextBtn.disabled = currentIndex >= maxIndex;
-            if (currentIndex >= maxIndex) {
-                nextBtn.style.pointerEvents = 'none';
-            } else {
-                nextBtn.style.pointerEvents = 'auto';
-            }
         }
     } else if (type === 'programs') {
         // Only show buttons on mobile (< 769px)
@@ -251,9 +169,7 @@ export function adjustCarouselForScreen() {
     if (newItemsPerView !== state.itemsPerView) {
         state.itemsPerView = newItemsPerView;
         state.currentEventsIndex = 0;
-        state.currentDeptsIndex = 0;
         updateCarouselPosition('events');
-        updateCarouselPosition('depts');
     }
 }
 

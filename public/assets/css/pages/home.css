@@ -137,7 +137,7 @@
 
 .vision-image-card {
     position: absolute;
-    border-radius: 20px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
     transition: transform 0.4s ease, z-index 0.4s ease;
@@ -228,7 +228,7 @@
     top: auto !important;
     left: auto !important;
     transform: rotate(6deg) !important;
-    border-radius: 18px !important;
+    border-radius: 0 !important;
     overflow: hidden !important;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25) !important;
     pointer-events: none !important;
@@ -254,7 +254,7 @@
     background: var(--color-primary);
     color: var(--color-white);
     padding: 0.7rem 1rem;
-    border-radius: 8px;
+    border-radius: 0;
     font-weight: 700;
     font-size: 0.95rem;
     text-decoration: none;
@@ -311,7 +311,7 @@
     width: 60px;
     height: 3px;
     background: var(--color-primary);
-    border-radius: 2px;
+    border-radius: 0;
     opacity: 0;
     animation: underlineReveal 0.6s ease-out 0.4s forwards;
 }
@@ -389,7 +389,7 @@
     min-width: 280px;
     height: 340px;
     position: relative;
-    border-radius: 16px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s;
@@ -481,7 +481,7 @@
     background: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(10px);
     padding: 0.5rem 1rem;
-    border-radius: 25px;
+    border-radius: 0;
     font-size: 0.85rem;
     font-weight: 600;
     width: fit-content;
@@ -549,7 +549,7 @@
     padding: 0.5rem 1rem;
     background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px);
-    border-radius: 24px;
+    border-radius: 0;
     border: 1px solid rgba(255, 255, 255, 0.3);
     width: fit-content;
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -590,7 +590,7 @@
 
 .program-item {
     background: var(--color-white);
-    border-radius: 20px;
+    border-radius: 0;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     text-align: center;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -676,7 +676,7 @@
     background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
     color: var(--color-white);
     padding: 0.4rem 1rem;
-    border-radius: 20px;
+    border-radius: 0;
     font-size: 0.75rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -712,7 +712,7 @@
     width: 100%;
     padding: 0.5rem;
     background: rgba(139, 0, 0, 0.03);
-    border-radius: 8px;
+    border-radius: 0;
     transition: all 0.3s;
 }
 
@@ -761,7 +761,7 @@
 
 .dept-card {
     background: var(--color-white);
-    border-radius: 10px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: var(--shadow);
     transition: transform 0.3s, box-shadow 0.3s;

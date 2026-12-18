@@ -33,7 +33,7 @@
     height: 300px;
     flex: 0 0 220px;
     scroll-snap-align: center;
-    border-radius: 12px;
+    border-radius: 0;
   }
 
   .event-info-overlay {
@@ -79,7 +79,7 @@
     width: 175px !important;
     height: 250px !important;
     flex: 0 0 175px !important;
-    border-radius: 10px;
+    border-radius: 0;
   }
 
   .event-info-overlay {

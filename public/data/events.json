@@ -54,5 +54,13 @@
         "time": "10h45",
         "description": "Réunir tous les frères en Christ",
         "image": "assets/images/evenements/44c241aacae91328811718a824c2ccc8.jpg"
+    },
+    {
+        "id": "050b28061086fa4f49709066",
+        "name": "Noel",
+        "date": "2026-12-25",
+        "time": "10h00",
+        "description": "Noel",
+        "image": "assets/images/evenements/313d7ae9e9b10a4cfd81433dac045ff2.jpg"
     }
 ]

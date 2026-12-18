@@ -142,7 +142,7 @@
     width: 100%;
     height: 520px;
     overflow: hidden;
-    border-radius: 20px;
+    border-radius: 0;
 }
 
 .page-juniors .department-leaders .leader-image-wrapper img {
@@ -183,7 +183,7 @@
     color: #ffffff;
     border: none;
     padding: 1rem 2.5rem;
-    border-radius: 50px;
+    border-radius: 0;
     transition: all 0.3s ease;
 }
 

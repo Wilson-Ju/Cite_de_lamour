@@ -28,7 +28,7 @@
 
 .department-image {
     width: 100%;
-    border-radius: 15px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: var(--shadow);
 }
@@ -68,7 +68,7 @@
 
 .department-hero-image {
     width: 100%;
-    border-radius: 15px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: var(--shadow-hover);
 }
@@ -103,7 +103,7 @@
 
 .leader-card {
     background: var(--color-white);
-    border-radius: 15px;
+    border-radius: 0;
     padding: 2rem;
     box-shadow: var(--shadow);
     text-align: center;
@@ -169,7 +169,7 @@
 .vision-eligibility {
     background: var(--color-white);
     padding: 3rem;
-    border-radius: 15px;
+    border-radius: 0;
     box-shadow: var(--shadow);
     text-align: center;
 }
@@ -243,7 +243,7 @@
 
 .activity-card {
     background: var(--color-white);
-    border-radius: 15px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: var(--shadow);
     transition: transform 0.3s, box-shadow 0.3s;
@@ -294,7 +294,7 @@
 
 .btn-join {
     padding: 1.2rem 3rem;
-    border-radius: 10px;
+    border-radius: 0;
     font-size: 1.1rem;
     font-weight: 600;
     cursor: pointer;

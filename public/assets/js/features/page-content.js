@@ -10,7 +10,7 @@ export function markPageObjects(doc) {
     // Compute these before adding wrappers so edits to mixed inline text retain stable identifiers.
     const keys = new Map(candidates.map(element => [element, objectKey(element)]));
     for (const element of candidates) {
-        if (element.matches('[aria-hidden="true"]') || element.closest('noscript, [aria-live], [role="status"], [role="alert"], select, option')) continue;
+        if (element.matches('[aria-hidden="true"]') || element.closest('noscript, [aria-live], [role="status"], [role="alert"], select, option, [data-carousel-controls]')) continue;
         const key = keys.get(element);
         if (element.matches('img')) { mark(element, key, 'image'); continue; }
         const text = hasText(element);

@@ -243,10 +243,10 @@
 
     <!-- Notre mission Section -->
     <section class="mission-section">
-        <div class="container">
+        <div class="container" data-carousel-gallery>
             <h2 class="section-title-center">Notre mission</h2>
             <p class="mission-subtitle">RENCONTRER – GRANDIR – SERVIR</p>
-            <div class="mission-carousel" id="missionCarousel">
+            <div class="mission-carousel" id="missionCarousel" data-carousel-track role="group" aria-label="Les trois axes de notre mission" tabindex="0">
                 <div class="mission-card">
                     <h3 class="mission-card-title">Rencontrer</h3>
                     <p class="mission-card-text">
@@ -269,6 +269,10 @@
                     </p>
                 </div>
             </div>
+            <nav class="gallery-carousel-controls" data-carousel-controls aria-label="Navigation de notre mission" hidden>
+                <button type="button" data-carousel-prev aria-label="Mission précédente" aria-controls="missionCarousel">‹</button>
+                <button type="button" data-carousel-next aria-label="Mission suivante" aria-controls="missionCarousel">›</button>
+            </nav>
         </div>
     </section>
 

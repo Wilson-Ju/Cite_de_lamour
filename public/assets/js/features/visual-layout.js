@@ -24,7 +24,7 @@ export function objectKey(element) {
 export function markBlocks(doc) {
     const containers = doc.querySelectorAll('main,header,footer,section,article,aside,nav,div,ul,ol,li,figure,form,fieldset');
     for (const element of containers) {
-        if (element.dataset.homeEdit || element.matches('[aria-hidden="true"]') || element.closest('[aria-live], [role="status"], [role="alert"]')) continue;
+        if (element.dataset.homeEdit || element.matches('[aria-hidden="true"]') || element.closest('[aria-live], [role="status"], [role="alert"], [data-carousel-controls]')) continue;
         mark(element, objectKey(element).replace(/^page\./, 'block.'), 'block');
     }
 }

@@ -83,10 +83,9 @@
     <div class="home-agenda-intro">
       <div><h2 id="agenda-title">À l’agenda</h2>
       <p>Les prochains événements et rendez-vous spéciaux de la Cité de l’amour.</p></div>
-      <div class="home-agenda-controls" aria-label="Navigation des événements" hidden>
-        <button type="button" data-agenda-prev aria-label="Événements précédents">‹</button>
-        <button type="button" data-agenda-pause aria-label="Mettre en pause le défilement" aria-pressed="false">Ⅱ</button>
-        <button type="button" data-agenda-next aria-label="Événements suivants">›</button>
+      <div class="home-agenda-controls" data-carousel-controls aria-label="Navigation des événements" hidden>
+        <button type="button" data-carousel-prev data-agenda-prev aria-label="Événements précédents">‹</button>
+        <button type="button" data-carousel-next data-agenda-next aria-label="Événements suivants">›</button>
       </div>
     </div>
     <div class="home-agenda-empty">
@@ -119,19 +118,20 @@
 </section>
 
 <!-- Departments Section -->
-<section class="departments" id="departements">
+<section class="departments home-departments-carousel" id="departements" aria-labelledby="departments-title">
     <div class="container">
-        <h2 class="section-title">Nos départements</h2>
-        <div class="departments-carousel-wrapper">
-            <button class="departments-carousel-btn prev-btn" id="departmentsPrev">
-                <i class="fas fa-chevron-left"></i>
-            </button>
-            <div class="departments-grid" id="departmentsGrid">
-                <!-- Departments will be dynamically loaded here -->
+        <header class="home-departments-intro">
+            <div>
+                <h2 class="section-title" id="departments-title">Nos départements</h2>
+                <p class="home-departments-description">Découvrez les ministères qui font vivre notre église et trouvez votre place dans la communauté.</p>
             </div>
-            <button class="departments-carousel-btn next-btn" id="departmentsNext">
-                <i class="fas fa-chevron-right"></i>
-            </button>
+            <div class="home-departments-controls" data-carousel-controls role="group" aria-label="Navigation des départements" hidden>
+                <button type="button" data-carousel-prev aria-controls="departmentsGrid" aria-label="Départements précédents">‹</button>
+                <button type="button" data-carousel-next aria-controls="departmentsGrid" aria-label="Départements suivants">›</button>
+            </div>
+        </header>
+        <div class="departments-grid" id="departmentsGrid" role="group" aria-label="Liste des départements" tabindex="0">
+            <!-- Departments will be dynamically loaded here -->
         </div>
     </div>
 </section>

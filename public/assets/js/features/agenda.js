@@ -1,10 +1,11 @@
+import { setupScrollingCarousel } from './scroll-carousel.js';
+
 const churchDate = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit',
 });
 const fullDate = new Intl.DateTimeFormat('fr-CA', {
     timeZone: 'UTC', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric',
 });
-const activeCarousels = new WeakMap();
 
 export function upcomingAgenda(events, now = new Date()) {
     const parts = Object.fromEntries(churchDate.formatToParts(now).map(({ type, value }) => [type, value]));
@@ -39,66 +40,12 @@ function formatTime(time) {
     return timeValue(time).replace(':', ' h ') || (typeof time === 'string' ? time : '');
 }
 
-function setupCarousel(section, list) {
-    const controls = section.querySelector('.home-agenda-controls');
-    if (!controls) return;
-    const pauseButton = controls.querySelector('[data-agenda-pause]');
-    const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    const listeners = new AbortController();
-    const options = {signal: listeners.signal};
-    let paused = motion.matches;
-    let timer = null;
-    let hovered = false;
-    let focused = false;
-    let visible = false;
-    const overflow = () => list.scrollWidth - list.clientWidth > 3;
-
-    function step(direction) {
-        if (!overflow()) return;
-        const maximum = list.scrollWidth - list.clientWidth;
-        const gap = parseFloat(getComputedStyle(list).columnGap) || 0;
-        const distance = (list.firstElementChild?.getBoundingClientRect().width || list.clientWidth) + gap;
-        let target = list.scrollLeft + direction * distance;
-        if (direction > 0 && list.scrollLeft >= maximum - 3) target = 0;
-        if (direction < 0 && list.scrollLeft <= 3) target = maximum;
-        list.scrollTo({left: Math.max(0, Math.min(maximum, target)), behavior: motion.matches ? 'instant' : 'smooth'});
-    }
-
-    function sync() {
-        const hasOverflow = overflow();
-        controls.hidden = !hasOverflow;
-        pauseButton.textContent = paused ? '▶' : 'Ⅱ';
-        pauseButton.setAttribute('aria-pressed', String(paused));
-        pauseButton.setAttribute('aria-label', paused ? 'Reprendre le défilement' : 'Mettre en pause le défilement');
-        const canPlay = hasOverflow && visible && !paused && !hovered && !focused && !document.hidden;
-        if (canPlay && timer === null) timer = window.setInterval(() => step(1), 4500);
-        if (!canPlay && timer !== null) { window.clearInterval(timer); timer = null; }
-    }
-
-    controls.querySelector('[data-agenda-prev]').addEventListener('click', () => step(-1), options);
-    controls.querySelector('[data-agenda-next]').addEventListener('click', () => step(1), options);
-    pauseButton.addEventListener('click', () => { paused = !paused; sync(); }, options);
-    section.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') { hovered = true; sync(); } }, options);
-    section.addEventListener('pointerleave', () => { hovered = false; sync(); }, options);
-    section.addEventListener('focusin', () => { focused = true; sync(); }, options);
-    section.addEventListener('focusout', event => { focused = section.contains(event.relatedTarget); sync(); }, options);
-    document.addEventListener('visibilitychange', sync, options);
-    motion.addEventListener('change', () => { paused = motion.matches; sync(); }, options);
-    const resize = new ResizeObserver(sync);
-    resize.observe(list);
-    const intersection = new IntersectionObserver(entries => { visible = entries[0].isIntersecting; sync(); });
-    intersection.observe(list);
-    sync();
-    activeCarousels.set(section, () => { listeners.abort(); resize.disconnect(); intersection.disconnect(); window.clearInterval(timer); });
-}
-
 export function renderAgenda(section, events) {
     if (!section) return;
     const upcoming = upcomingAgenda(events);
     const list = section.querySelector('.home-agenda-list');
     const empty = section.querySelector('.home-agenda-empty');
-    activeCarousels.get(section)?.();
-    activeCarousels.delete(section);
+
     list.replaceChildren();
     for (const event of upcoming) {
         const date = new Date(event.date + 'T00:00:00Z');
@@ -129,5 +76,5 @@ export function renderAgenda(section, events) {
     }
     list.hidden = upcoming.length === 0;
     empty.hidden = upcoming.length > 0;
-    setupCarousel(section, list);
+    setupScrollingCarousel(section, list);
 }

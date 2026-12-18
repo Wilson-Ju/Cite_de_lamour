@@ -1,0 +1,198 @@
+/* Carrousels des galeries et des cartes de mission. */
+.gallery-carousel-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    margin-top: .75rem;
+}
+
+.gallery-carousel-controls[hidden] { display: none; }
+
+.gallery-carousel-controls button {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    background: #fff;
+    color: #52212e;
+    border: 1px solid #cbaa9c;
+    border-radius: 0;
+    font: 700 1.6rem/1 system-ui, sans-serif;
+    cursor: pointer;
+}
+
+.gallery-carousel-controls button:is(:hover, :focus-visible) {
+    background: #52212e;
+    color: #fff;
+}
+
+[data-carousel-track] {
+    min-width: 0;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #a56e63 transparent;
+}
+
+[data-carousel-track] > * { scroll-snap-align: start; }
+[data-carousel-track]:focus-visible { outline: 2px solid #a56e63; outline-offset: 2px; }
+
+.page-commencer-ici .mission-section .container[data-carousel-gallery] {
+    max-width: 1200px;
+    padding-inline: 1rem;
+}
+
+.page-commencer-ici .mission-carousel[data-carousel-track] {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 1rem) / 2);
+    gap: 1rem;
+    justify-content: start;
+    width: 100%;
+    overflow-x: auto;
+    padding: 0 0 .5rem;
+    margin: 0;
+}
+
+.page-commencer-ici .mission-carousel[data-carousel-track] .mission-card {
+    min-width: 0;
+    max-width: none;
+    padding: clamp(1.25rem, 4vw, 2.75rem);
+    overflow-wrap: anywhere;
+}
+
+.page-commencer-ici .mission-card-title { font-size: clamp(1.5rem, 4vw, 2.8rem); }
+
+/* Les anciennes galeries superposées gardent leurs éléments HTML pour l’éditeur. */
+body [data-carousel-gallery] > .photo-carousel[data-carousel-track] {
+    position: relative;
+    display: grid !important;
+    grid-template-columns: none !important;
+    grid-auto-flow: column;
+    grid-auto-columns: 100%;
+    gap: .75rem;
+    justify-content: start;
+    width: 100% !important;
+    max-width: 100%;
+    min-width: 0;
+    height: auto !important;
+    min-height: 0;
+    margin: 0;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    background: transparent;
+    animation: none !important;
+    transform: none !important;
+    opacity: 1;
+}
+
+body [data-carousel-gallery] > .photo-carousel[data-carousel-track] > * {
+    display: block;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    min-width: 0;
+    height: auto !important;
+    min-height: 0;
+    max-height: none !important;
+    aspect-ratio: 4 / 3;
+    transform: none !important;
+    box-shadow: none;
+    z-index: auto;
+    overflow: hidden;
+}
+
+body [data-carousel-gallery] > .photo-carousel[data-carousel-track] img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center;
+    transform: none !important;
+    border-radius: 0;
+}
+
+body [data-carousel-gallery] > .photo-carousel[data-carousel-track] > img {
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+}
+
+body [data-carousel-gallery] > .photo-carousel[data-carousel-track] > :hover {
+    transform: none !important;
+    box-shadow: none;
+}
+
+/* Deux colonnes sur ordinateur, texte puis galerie sur téléphone. */
+body .section-presentation.gallery-carousel-presentation[data-carousel-gallery],
+body.page-jeunes-adultes .department-hero .section-presentation.gallery-carousel-presentation[data-carousel-gallery] {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) !important;
+    grid-template-areas: "text gallery" "text controls";
+    gap: .75rem clamp(1.5rem, 4vw, 3.5rem) !important;
+    align-items: center;
+}
+
+body .section-presentation-reverse.gallery-carousel-presentation[data-carousel-gallery] {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) !important;
+    grid-template-areas: "gallery text" "controls text";
+}
+
+.gallery-carousel-presentation > .section-text-content { grid-area: text; min-width: 0; }
+.gallery-carousel-presentation > .photo-carousel { grid-area: gallery; align-self: end; }
+.gallery-carousel-presentation > .gallery-carousel-controls { grid-area: controls; align-self: start; margin: 0; }
+
+.page-jeunes-adultes .department-hero .gallery-carousel-presentation .section-title-hero {
+    font-size: clamp(2.25rem, 5.5vw, 5rem) !important;
+    overflow-wrap: anywhere;
+}
+
+.page-join .join-hero-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: clamp(1.5rem, 5vw, 4rem) !important;
+    align-items: center;
+}
+
+.page-join .join-hero-left-section[data-carousel-gallery] { min-width: 0; width: 100%; margin-right: 0 !important; }
+.page-join .join-hero-layout .join-hero-text-content { min-width: 0; padding: 0 !important; margin: 0 !important; }
+.page-join .join-hero-layout .join-hero-description { margin: 1rem auto 0 !important; font-size: clamp(1rem, 2.2vw, 1.5rem); }
+
+@media (max-width: 768px) {
+    .page-commencer-ici .mission-carousel[data-carousel-track] { grid-auto-columns: 90%; }
+
+    body .section-presentation.gallery-carousel-presentation[data-carousel-gallery],
+    body.page-jeunes-adultes .department-hero .section-presentation.gallery-carousel-presentation[data-carousel-gallery],
+    body .section-presentation-reverse.gallery-carousel-presentation[data-carousel-gallery] {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-areas: "text" "gallery" "controls";
+        gap: .75rem !important;
+    }
+
+    .page-jeunes-adultes .department-hero .gallery-carousel-presentation .section-title-hero { font-size: 2.25rem !important; }
+
+    .page-join .join-hero-layout { grid-template-columns: minmax(0, 1fr) !important; gap: 1.25rem !important; }
+
+    .page-medias .department-hero .section-presentation {
+        grid-template-columns: minmax(0, 1fr) !important;
+        justify-items: center !important;
+        width: 100%;
+        max-width: 100% !important;
+        margin-inline: auto;
+    }
+
+    .page-medias .department-hero .section-presentation .section-text-content {
+        width: 100%;
+        max-width: 100% !important;
+        padding-inline: 0 !important;
+        margin-inline: auto;
+        text-align: center !important;
+    }
+
+    .page-medias .department-hero .section-text-content :is(.section-label, .section-title-hero, .section-description) {
+        text-align: center !important;
+        margin-inline: auto;
+    }
+}

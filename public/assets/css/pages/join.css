@@ -102,7 +102,7 @@
 
 .join-hero-image-item {
     position: absolute;
-    border-radius: 8px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease, z-index 0.4s ease;
@@ -194,7 +194,7 @@
     gap: 0.75rem;
     background: rgba(255, 255, 255, 0.15);
     padding: 1rem 1.5rem;
-    border-radius: 50px;
+    border-radius: 0;
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
@@ -214,7 +214,7 @@
 }
 
 .hero-image-wrapper {
-    border-radius: 20px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
     position: relative;
@@ -268,7 +268,7 @@
     background: var(--color-primary);
     color: var(--color-white);
     padding: 0.5rem 1.5rem;
-    border-radius: 50px;
+    border-radius: 0;
     font-size: 0.9rem;
     font-weight: 600;
     letter-spacing: 1px;
@@ -299,7 +299,7 @@
 
 .service-card-modern {
     background: var(--color-white);
-    border-radius: 20px;
+    border-radius: 0;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -446,7 +446,7 @@
     background: var(--color-primary);
     color: var(--color-white);
     padding: 1.2rem 3rem;
-    border-radius: 50px;
+    border-radius: 0;
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: 700;
@@ -497,7 +497,7 @@
 .contact-form {
     background: rgba(139, 0, 0, 0.1);
     padding: 3rem;
-    border-radius: 8px;
+    border-radius: 0;
     border-left: 4px solid #8B0000;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
@@ -505,7 +505,7 @@
 .contact-info-card {
     background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 100%);
     padding: 3rem;
-    border-radius: 20px;
+    border-radius: 0;
     color: var(--color-white);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     position: sticky;
@@ -578,7 +578,7 @@
     width: 100%;
     padding: 1.2rem 1.5rem;
     border: 2px solid #e0e0e0;
-    border-radius: 12px;
+    border-radius: 0;
     font-size: 1rem;
     font-family: inherit;
     transition: all 0.3s;
@@ -605,7 +605,7 @@
     color: var(--color-white);
     border: none;
     padding: 1.4rem 2rem;
-    border-radius: 12px;
+    border-radius: 0;
     font-size: 1.1rem;
     font-weight: 600;
     cursor: pointer;
@@ -639,7 +639,7 @@
     background: rgba(76, 175, 80, 0.9);
     color: white;
     padding: 1.5rem;
-    border-radius: 10px;
+    border-radius: 0;
     margin-bottom: 2rem;
     display: flex;
     align-items: center;

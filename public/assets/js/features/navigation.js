@@ -30,17 +30,6 @@ export function setupEventListeners() {
         });
     }
 
-    // Departments carousel
-    const departmentsPrev = document.getElementById('departmentsPrev');
-    const departmentsNext = document.getElementById('departmentsNext');
-    
-    if (departmentsPrev) {
-        departmentsPrev.addEventListener('click', () => navigateCarousel('departments', -1));
-    }
-    if (departmentsNext) {
-        departmentsNext.addEventListener('click', () => navigateCarousel('departments', 1));
-    }
-    
     // Programs carousel
     const programsPrev = document.getElementById('programsPrev');
     const programsNext = document.getElementById('programsNext');
@@ -135,11 +124,9 @@ export function setupEventListeners() {
     document.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowLeft') {
             navigateCarousel('events', -1);
-            navigateCarousel('departments', -1);
             navigateCarousel('programs', -1);
         } else if (e.key === 'ArrowRight') {
             navigateCarousel('events', 1);
-            navigateCarousel('departments', 1);
             navigateCarousel('programs', 1);
         }
     });

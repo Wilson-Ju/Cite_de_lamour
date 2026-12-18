@@ -211,7 +211,7 @@ body:not(.page-hommes):not(.page-femmes):not(.page-ados):not(.page-juniors):not(
     height: 2px;
     background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-secondary) 100%);
     transition: width 0.3s ease;
-    border-radius: 2px;
+    border-radius: 0;
 }
 
 .department-header-transparent .nav-link:hover::after {
@@ -260,7 +260,7 @@ body:not(.page-hommes):not(.page-femmes):not(.page-ados):not(.page-juniors):not(
     color: var(--color-white);
     border: none;
     padding: 0.75rem 1.5rem;
-    border-radius: 5px;
+    border-radius: 0;
     cursor: pointer;
     font-weight: 600;
     display: flex;

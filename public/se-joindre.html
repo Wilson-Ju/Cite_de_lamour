@@ -89,9 +89,9 @@
         <div class="container">
             <div class="join-hero-layout">
                 <!-- Images Grid à gauche -->
-                <div class="join-hero-left-section">
+                <div class="join-hero-left-section" data-carousel-gallery>
                     <p class="se-joindre-label">se joindre a nous</p>
-                    <div class="join-hero-images-grid">
+                    <div class="join-hero-images-grid photo-carousel" id="joinHeroCarousel" data-carousel-track role="group" aria-label="Photos de la communauté" tabindex="0">
                         <div class="join-hero-image-item join-hero-image-top">
                             <img src="assets/images/sejoindreanous1.jpg" alt="Communauté">
                         </div>
@@ -105,6 +105,10 @@
                             <img src="assets/images/sejoindreanous4.jpg" alt="Communauté">
                         </div>
                     </div>
+                    <nav class="gallery-carousel-controls" data-carousel-controls aria-label="Navigation des photos de la communauté" hidden>
+                        <button type="button" data-carousel-prev aria-label="Photo précédente" aria-controls="joinHeroCarousel">‹</button>
+                        <button type="button" data-carousel-next aria-label="Photo suivante" aria-controls="joinHeroCarousel">›</button>
+                    </nav>
                 </div>
                 
                 <!-- Texte à droite -->
@@ -139,12 +143,12 @@
                     </button>
                     <div class="services-grid-modern services-carousel-track" id="servicesCarousel" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin: 2rem 0;">
                     <!-- Service 1: Baptême -->
-                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 12px; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
+                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 0; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
                         <h2 class="service-title-gradient" style="font-size: 2.5rem; font-weight: 900; color: #ffffff; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 2px; font-family: 'Montserrat', sans-serif;">Baptême</h2>
                         <p class="service-description-gradient" style="color: #ffffff; font-size: 1rem; line-height: 1.8; flex-grow: 1; font-family: 'Montserrat', sans-serif;">
                             Se faire baptiser, c'est répondre à l'appel de Jésus. C'est plonger pour mourir à l'ancienne vie, et remonter pour vivre dans la sienne. C'est sceller publiquement l'amour, la foi et l'espérance qui nous unissent à Christ.
                         </p>
-                        <div class="bible-quote-gradient" style="margin-top: 1.5rem; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 8px;">
+                        <div class="bible-quote-gradient" style="margin-top: 1.5rem; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 0;">
                             <p style="font-style: italic; margin: 0.5rem 0; color: #ffffff; font-size: 0.95rem; line-height: 1.6;">« Nous avons été ensevelis avec lui par le baptême en sa mort, afin que, comme Christ est ressuscité… nous marchions aussi en nouveauté de vie. »</p>
                             <span style="display: block; text-align: right; margin-top: 0.8rem; font-weight: 600; color: #ffffff; font-size: 0.85rem;">Romains 6 : 4</span>
                         </div>
@@ -154,12 +158,12 @@
                     </div>
 
                     <!-- Service 2: Préparation au Mariage -->
-                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 12px; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
+                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 0; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
                         <h2 class="service-title-gradient" style="font-size: 2.5rem; font-weight: 900; color: #ffffff; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 2px; font-family: 'Montserrat', sans-serif;">Préparation au Mariage</h2>
                         <p class="service-description-gradient" style="color: #ffffff; font-size: 1rem; line-height: 1.8; margin-bottom: 0.5rem; font-family: 'Montserrat', sans-serif;">
                             Le mariage n'est pas qu'un engagement humain, mais une alliance devant Dieu. Nous aidons les couples à discerner, à se préparer et à s'engager pour bâtir un foyer qui reflète l'amour de Christ.
                         </p>
-                        <div class="bible-quote-gradient" style="margin: 0.5rem 0 1.5rem 0; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 8px;">
+                        <div class="bible-quote-gradient" style="margin: 0.5rem 0 1.5rem 0; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 0;">
                             <p style="font-style: italic; margin: 0.5rem 0; color: #ffffff; font-size: 0.95rem; line-height: 1.6;">« Bâtissez votre maison sur le roc. »</p>
                             <span style="display: block; text-align: right; margin-top: 0.8rem; font-weight: 600; color: #ffffff; font-size: 0.85rem;">Matthieu 7 : 24</span>
                         </div>
@@ -169,12 +173,12 @@
                     </div>
 
                     <!-- Service 3: Soutien Spirituel -->
-                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 12px; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
+                    <div class="service-card-gradient reveal" style="background: rgba(139, 0, 0, 0.75); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-radius: 0; padding: 2.5rem; min-height: 400px; display: flex; flex-direction: column; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);">
                         <h2 class="service-title-gradient" style="font-size: 2.5rem; font-weight: 900; color: #ffffff; margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 2px; font-family: 'Montserrat', sans-serif;">Soutien Spirituel</h2>
                         <p class="service-description-gradient" style="color: #ffffff; font-size: 1rem; line-height: 1.8; margin-bottom: 0.5rem; font-family: 'Montserrat', sans-serif;">
                             Par la prière et l'écoute, nous accompagnons ceux qui traversent des défis, des doutes ou des saisons difficiles.
                         </p>
-                        <div class="bible-quote-gradient" style="margin: 0.5rem 0 1.5rem 0; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 8px;">
+                        <div class="bible-quote-gradient" style="margin: 0.5rem 0 1.5rem 0; padding: 1.2rem; background: rgba(255, 255, 255, 0.1); border-left: 4px solid #ffffff; border-radius: 0;">
                             <p style="font-style: italic; margin: 0.5rem 0; color: #ffffff; font-size: 0.95rem; line-height: 1.6;">« Portez les fardeaux les uns des autres »</p>
                             <span style="display: block; text-align: right; margin-top: 0.8rem; font-weight: 600; color: #ffffff; font-size: 0.85rem;">Galates 6 : 2</span>
                         </div>
@@ -203,7 +207,7 @@
                         <p class="join-subtitle" style="color: #000000; font-size: 1.2rem; line-height: 1.7; margin-bottom: 0.5rem;">
                             Être membre, c'est aussi servir.
                         </p>
-                        <div class="bible-quote-gradient" style="margin: 0.5rem auto 1.5rem auto; padding: 1.2rem; background: rgba(139, 0, 0, 0.1); border-left: 4px solid #8B0000; border-radius: 8px; max-width: 600px;">
+                        <div class="bible-quote-gradient" style="margin: 0.5rem auto 1.5rem auto; padding: 1.2rem; background: rgba(139, 0, 0, 0.1); border-left: 4px solid #8B0000; border-radius: 0; max-width: 600px;">
                             <p style="font-style: italic; margin: 0.5rem 0; color: #000000; font-size: 1rem; line-height: 1.6;">« Chacun a reçu un don, qu'il le mette au service des autres. »</p>
                             <span style="display: block; text-align: right; margin-top: 0.8rem; font-weight: 600; color: #8B0000; font-size: 0.9rem;">1 Pierre 4 : 10</span>
                         </div>
@@ -279,7 +283,7 @@
                         <p class="join-subtitle" style="color: #000000; font-size: 1.2rem; line-height: 1.7; margin-bottom: 2rem;">
                             Votre don contribue à soutenir l'enseignement, la formation, le service et l'accueil de toutes les générations, dont de nombreux étudiants et nouveaux croyants.
                         </p>
-                        <a href="faire_un_don.html" class="btn-donation" style="display: inline-block; background: #8B0000; color: #ffffff; padding: 1rem 2.5rem; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: all 0.3s ease; font-family: 'Montserrat', sans-serif;">
+                        <a href="faire_un_don.html" class="btn-donation" style="display: inline-block; background: #8B0000; color: #ffffff; padding: 1rem 2.5rem; border-radius: 0; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: all 0.3s ease; font-family: 'Montserrat', sans-serif;">
                             Faire un don
                         </a>
                     </div>

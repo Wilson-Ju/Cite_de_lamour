@@ -7,7 +7,7 @@
     border-left: 4px solid #d4af37;
     padding: 1.5rem;
     margin: 2rem 0;
-    border-radius: 8px;
+    border-radius: 0;
     animation: fadeIn 1.2s ease-out 0.3s both;
     transition: transform 0.3s ease;
 }
@@ -68,7 +68,7 @@
 .form-status {
   margin: 14px 0;
   padding: 12px 14px;
-  border-radius: 12px;
+  border-radius: 0;
   font-size: 0.95rem;
   line-height: 1.3;
   display: none;
@@ -105,7 +105,7 @@
 .form-status {
   margin: 14px 0;
   padding: 12px 14px;
-  border-radius: 12px;
+  border-radius: 0;
   font-size: 0.95rem;
   line-height: 1.3;
   display: none;
@@ -235,8 +235,8 @@ body[class*="page-"] .department-join .section-title-large,
     background: #efefef;                 /* gris clair */
     padding: 40px 28px;                  /* espace intÃ©rieur */
 
-    border-top-left-radius: 48px;
-    border-bottom-left-radius: 48px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
     border-top-right-radius: 0;
     border-bottom-right-radius: 0;
 
@@ -322,7 +322,7 @@ body[class*="page-"] .department-join .section-title-large,
 .department-join .btn-join {
     width: 100%;                     /* mÃªme largeur pour les deux */
     padding: 0.9rem 2.4rem;
-    border-radius: 16px;             /* rectangle Ã  coins arrondis */
+    border-radius: 0;
     border: none;
     display: inline-flex;
     align-items: center;
@@ -404,12 +404,12 @@ body[class*="page-"] .department-join .section-title-large,
     width: auto;
 }
 
-/* Boutons rectangulaires, coins arrondis, largeur auto */
+/* Boutons rectangulaires, largeur auto */
 .department-join .btn-join {
     width: auto;                 /* largeur = contenu */
     min-width: 260px;            /* petite base pour garder la forme */
     padding: 0.9rem 2.4rem;
-    border-radius: 16px;
+    border-radius: 0;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -514,7 +514,7 @@ body[class*="page-"] .department-join .section-title-large,
 .contact-form {
     background: rgba(139, 0, 0, 0.1);
     padding: 3rem;
-    border-radius: 8px;
+    border-radius: 0;
     border-left: 4px solid #8B0000;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
     transition: box-shadow 0.3s ease;
@@ -551,7 +551,7 @@ select.form-input {
     width: 100%;
     padding: 1.25rem 1.5rem;
     border: 2px solid rgba(255, 255, 255, 0.3);
-    border-radius: 12px;
+    border-radius: 0;
     font-size: 1rem;
     font-family: 'Montserrat', sans-serif;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -597,7 +597,7 @@ select.form-input {
     color: var(--color-white);
     border: none;
     padding: 1.25rem 2rem;
-    border-radius: 12px;
+    border-radius: 0;
     font-size: 1.1rem;
     font-weight: 600;
     font-family: 'Montserrat', sans-serif;

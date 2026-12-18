@@ -140,7 +140,7 @@
     width: 100%;
     height: 560px;
     overflow: hidden;
-    border-radius: 20px;
+    border-radius: 0;
 }
 
 .page-pastoral .department-leaders .leader-image-wrapper img {
@@ -181,7 +181,7 @@
     color: #ffffff;
     border: none;
     padding: 1rem 2.5rem;
-    border-radius: 50px;
+    border-radius: 0;
     transition: all 0.3s ease;
 }
 
@@ -218,7 +218,7 @@
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 1rem;
+    border-radius: 0;
 }
 
 .pastor-profile-text {

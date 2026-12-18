@@ -381,7 +381,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     height: 900px;
     overflow: hidden;
     background: #ffffff;
-    border-radius: 12px;
+    border-radius: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -391,7 +391,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     width: 150%;
     height: 120%;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 0;
 }
 
 .page-hommes .leader-label {
@@ -449,7 +449,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     color: #ffffff;
     border: none;
     padding: 1rem 2.5rem;
-    border-radius: 50px;
+    border-radius: 0;
     transition: all 0.3s ease;
 }
 
@@ -601,7 +601,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     width: 110%;
     height: 620px;
     overflow: hidden;
-    border-radius: 0 20px 20px 0;
+    border-radius: 0;
     background: #f0f0f0;
     animation: fadeInRight 0.8s ease-out 0.3s both;
     transition: transform 0.3s ease;
@@ -641,7 +641,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     height: 600px;
     overflow: hidden;
     background: #ffffff;
-    border-radius: 12px;
+    border-radius: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -651,7 +651,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 0;
 }
 
 .page-femmes .leader-label {
@@ -704,7 +704,7 @@ body[class*="page-"] .department-leaders .leader-name-large,
     color: #ffffff !important;
     border: none !important;
     padding: 1rem 2.5rem;
-    border-radius: 10px !important;
+    border-radius: 0 !important;
     transition: all 0.3s ease;
 }
 

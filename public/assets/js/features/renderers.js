@@ -1,5 +1,6 @@
 import { state } from '../core/state.js';
 import { updateCarouselPosition, updateCarouselButtons } from './carousels.js';
+import { setupScrollingCarousel } from './scroll-carousel.js';
 
 // Render Programs Grid
 export function renderPrograms() {
@@ -60,86 +61,75 @@ export function renderPrograms() {
     }
 }
 
-// Render Departments Grid
+// Render the department cards in their horizontal carousel.
 export function renderDepartments() {
     const grid = document.getElementById('departmentsGrid');
     if (!grid) return;
 
-    // Ensure all departments are displayed
-    if (state.departmentsData.length === 0) {
-        grid.innerHTML = '<p>Aucun département disponible</p>';
-        return;
-    }
-
-    console.log('=== RENDU DES DÉPARTEMENTS ===');
-    console.log('Nombre de départements:', state.departmentsData.length);
-    console.log('Données des départements:', state.departmentsData);
-    
-    grid.innerHTML = state.departmentsData.map(dept => {
-        // Si le département a une URL, créer un lien, sinon utiliser l'ancienne méthode
-        const url = dept.url || '#';
-        const fallbackImage = 'assets/images/departementacceuil.jpeg';
-        const imageUrl = typeof dept.image === 'string' && dept.image.trim()
-            ? dept.image.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
-            : fallbackImage;
-        
-        console.log(`Rendu département "${dept.name}" avec image: ${imageUrl}`);
-        
+    grid.replaceChildren();
+    const fallbackImage = 'assets/images/departementacceuil.jpeg';
+    for (const dept of state.departmentsData) {
+        const url = typeof dept.url === 'string' ? dept.url.trim() : '';
+        let destination = '';
         if (url && url !== '#') {
-            return `
-                <a href="${url}" class="dept-card-link">
-                    <div class="dept-card">
-                        <img src="${imageUrl}" alt="" class="dept-image" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='${fallbackImage}'">
-                        <div class="dept-name">${dept.name}</div>
-                    </div>
-                </a>
-            `;
-        } else {
-            return `
-                <div class="dept-card" onclick="showDepartmentDetail(${dept.id})">
-                    <img src="${imageUrl}" alt="" class="dept-image" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='${fallbackImage}'">
-                    <div class="dept-name">${dept.name}</div>
-                </div>
-            `;
+            try {
+                if (['http:', 'https:'].includes(new URL(url, document.baseURI).protocol)) destination = url;
+            } catch {}
         }
-    }).join('');
+        const wrapper = document.createElement(destination ? 'a' : 'div');
+        wrapper.className = 'dept-card-link';
+        if (destination) {
+            wrapper.href = destination;
+        } else {
+            wrapper.setAttribute('role', 'button');
+            wrapper.tabIndex = 0;
+            wrapper.addEventListener('click', () => showDepartmentDetail(dept.id));
+            wrapper.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    wrapper.click();
+                }
+            });
+        }
 
-    
-    // Initialize carousel for departments on mobile
-    if (window.innerWidth < 769) {
-        state.currentDeptsIndex = 0;
-        setTimeout(() => {
-            updateCarouselPosition('departments');
-            updateCarouselButtons('departments');
-        }, 100);
+        const card = document.createElement('div');
+        card.className = 'dept-card';
+        const image = document.createElement('img');
+        image.className = 'dept-image';
+        image.alt = '';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        image.src = typeof dept.image === 'string' && /^(?:assets\/images\/|https?:\/\/)/i.test(dept.image) ? dept.image : fallbackImage;
+        image.addEventListener('error', () => { image.src = fallbackImage; }, {once: true});
+
+        const content = document.createElement('div');
+        content.className = 'dept-content';
+        const title = document.createElement('h3');
+        title.className = 'dept-name';
+        title.textContent = dept.name;
+        const description = document.createElement('p');
+        description.className = 'dept-description';
+        description.textContent = dept.description || '';
+        description.hidden = !description.textContent;
+        const action = document.createElement('span');
+        action.className = 'dept-action';
+        action.textContent = 'Découvrir le département';
+        content.append(title, description, action);
+        card.append(image, content);
+        wrapper.append(card);
+        grid.append(wrapper);
     }
-    
-    // Update on window resize
-    let resizeTimeout;
-    window.addEventListener('resize', () => {
-        clearTimeout(resizeTimeout);
-        resizeTimeout = setTimeout(() => {
-            if (window.innerWidth < 769) {
-                updateCarouselButtons('departments');
-            } else {
-                const prevBtn = document.getElementById('departmentsPrev');
-                const nextBtn = document.getElementById('departmentsNext');
-                if (prevBtn) prevBtn.style.display = 'none';
-                if (nextBtn) nextBtn.style.display = 'none';
-            }
-        }, 250);
-    });
+
+    if (!grid.children.length) {
+        const empty = document.createElement('p');
+        empty.textContent = 'Aucun département disponible';
+        grid.append(empty);
+    }
+    setupScrollingCarousel(grid.closest('#departements'), grid);
 }
 
-// Show department detail (can be expanded to modal)
+// Department records without a page still present their details.
 export function showDepartmentDetail(deptId) {
     const dept = state.departmentsData.find(d => d.id === deptId);
-    if (dept) {
-        alert(`Département: ${dept.name}\n\n${dept.description}`);
-        // You can implement a modal here
-    }
+    if (dept) alert(`Département: ${dept.name}\n\n${dept.description}`);
 }
-
-
-// Compatibility for cards generated with an inline click handler.
-window.showDepartmentDetail = showDepartmentDetail;

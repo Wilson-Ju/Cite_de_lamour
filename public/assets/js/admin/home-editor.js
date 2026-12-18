@@ -313,7 +313,7 @@ function connectPreview() {
         html:not(.editor-interacting) [data-home-edit]:hover:not(:has([data-home-edit]:hover)) { outline: 2px dashed #2382ee !important; outline-offset: 2px; }
         [data-editor-selected] { outline: 3px solid #2382ee !important; outline-offset: 3px; }
         [data-home-edit]:focus-visible { outline: 3px solid #2382ee !important; }
-        .editor-hero-image-button { position: absolute; top: 1rem; right: 1rem; z-index: 5; padding: .55rem .8rem; border: 1px solid #2382ee; border-radius: .35rem; background: #fff; color: #16487a; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+        .editor-hero-image-button { position: absolute; top: 1rem; right: 1rem; z-index: 5; padding: .55rem .8rem; border: 1px solid #2382ee; border-radius: 0; background: #fff; color: #16487a; font: 600 14px system-ui, sans-serif; cursor: pointer; }
     `;
     doc.head.append(style);
     doc.documentElement.classList.toggle('editor-interacting', interacting);

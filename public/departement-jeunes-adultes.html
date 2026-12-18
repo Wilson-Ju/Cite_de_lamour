@@ -89,7 +89,7 @@
     <!-- Hero Section -->
     <section class="department-hero">
         <div class="container">
-            <div class="section-presentation">
+            <div class="section-presentation gallery-carousel-presentation" data-carousel-gallery>
                 <div class="section-text-content">
                     <div class="section-label">DÉPARTEMENT</div>
                     <h1 class="section-title-large section-title-hero">JEUNES ADULTES</h1>
@@ -100,7 +100,7 @@
                         À l'image de Timothée, nous voulons être des jeunes qui vivent leur foi avec sérieux, audace et détermination, portant le Royaume là où nous sommes : dans nos études, nos carrières, nos relations et nos projets.
                     </p>
                 </div>
-                <div class="vision-images-grid">
+                <div class="vision-images-grid photo-carousel" id="jeunesHeroCarousel" data-carousel-track role="group" aria-label="Photos des jeunes adultes" tabindex="0">
                     <div class="vision-image-card image-1">
                         <img src="assets/images/jeunes1.jpeg" alt="Département Jeunes Adultes">
                     </div>
@@ -111,6 +111,10 @@
                         <img src="assets/images/jeunes3.jpeg" alt="Communauté des jeunes adultes">
                     </div>
                 </div>
+                <nav class="gallery-carousel-controls" data-carousel-controls aria-label="Navigation des photos des jeunes adultes" hidden>
+                    <button type="button" data-carousel-prev aria-label="Photo précédente" aria-controls="jeunesHeroCarousel">‹</button>
+                    <button type="button" data-carousel-next aria-label="Photo suivante" aria-controls="jeunesHeroCarousel">›</button>
+                </nav>
             </div>
         </div>
     </section>
@@ -163,7 +167,7 @@
     <!-- Protocole et Confraternité Section -->
     <section class="department-main">
         <div class="container">
-            <div class="section-presentation">
+            <div class="section-presentation gallery-carousel-presentation" data-carousel-gallery>
                 <div class="section-text-content">
                     <div class="section-label">PROTOCOLE ET COMFRAT</div>
                     <h2 class="section-title-large">PROTOCOLE ET COMFRAT</h2>
@@ -177,10 +181,14 @@
                         À la fin de chaque culte, nous organisons un moment fraternel autour d'un repas afin de favoriser la communion, l'écoute, l'encouragement et l'intégration de chacun dans la vie de l'église.
                     </p>
                 </div>
-                <div class="section-image-wrapper confraternite-photos" style="position: relative; width: 100%; height: 500px; overflow: visible; background: transparent;">
-                    <img src="assets/images/jeunes1.jpeg" alt="Jeunes" style="position: absolute; top: 0; left: 0; width: 75%; height: 70%; object-fit: cover; object-position: center 30%; border-radius: 12px; z-index: 1; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);">
-                    <img src="assets/images/comfrat.jpeg" alt="Comfrat" style="position: absolute; bottom: 0; right: 0; width: 65%; height: 60%; object-fit: cover; object-position: center 30%; border-radius: 12px; z-index: 2; box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4);">
+                <div class="section-image-wrapper confraternite-photos photo-carousel" id="comfratCarousel" data-carousel-track role="group" aria-label="Photos du protocole et de la communion fraternelle" tabindex="0">
+                    <img src="assets/images/jeunes1.jpeg" alt="Jeunes">
+                    <img src="assets/images/comfrat.jpeg" alt="Comfrat">
                 </div>
+                <nav class="gallery-carousel-controls" data-carousel-controls aria-label="Navigation des photos du protocole et de la communion fraternelle" hidden>
+                    <button type="button" data-carousel-prev aria-label="Photo précédente" aria-controls="comfratCarousel">‹</button>
+                    <button type="button" data-carousel-next aria-label="Photo suivante" aria-controls="comfratCarousel">›</button>
+                </nav>
             </div>
         </div>
     </section>

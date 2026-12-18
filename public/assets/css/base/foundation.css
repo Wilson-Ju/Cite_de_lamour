@@ -8,6 +8,10 @@
     box-sizing: border-box;
 }
 
+:where(button, input:not([type="radio"], [type="checkbox"]), select, textarea) {
+    border-radius: 0;
+}
+
 /* Palette Cité de l'amour – couleurs de l'église */
 :root {
     --color-primary: #8B0000;

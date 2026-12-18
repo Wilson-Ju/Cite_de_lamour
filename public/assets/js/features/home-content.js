@@ -28,6 +28,7 @@ export function markHomeObjects(doc, state) {
         ['.home-agenda-empty a', 'agenda.programs', 'link'],
         ['#programs .section-title', 'programs.title'],
         ['#departements .section-title', 'departments.title'],
+        ['.home-departments-description', 'departments.description'],
         ['.footer-logo img', 'footer.logo', 'image'],
         ['.footer-title', 'footer.title'],
         ['.footer-section-title', 'footer.connect'],
@@ -73,6 +74,8 @@ export function markHomeObjects(doc, state) {
         if (id == null) return;
         mark(card.closest('a') || card, `dept.${id}.block`, 'block');
         mark(card.querySelector('.dept-name'), `dept.${id}.name`, card.closest('a') ? 'link' : 'text');
+        mark(card.querySelector('.dept-description'), `dept.${id}.description`);
+        mark(card.querySelector('.dept-action'), `dept.${id}.action`);
         mark(card.querySelector('img'), `dept.${id}.image`, 'image');
     });
     doc.querySelectorAll('.home-agenda-item[data-home-record]').forEach(card => mark(card, `event.${card.dataset.homeRecord}.block`, 'block'));
