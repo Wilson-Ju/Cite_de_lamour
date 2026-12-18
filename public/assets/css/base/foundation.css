@@ -1,0 +1,55 @@
+﻿/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=BBH+Bartle&family=BBH+Hegarty&family=Cal+Sans&family=Corinthia:wght@400;700&family=Ephesis&family=Monsieur+La+Doulaise&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Palette Cité de l'amour – couleurs de l'église */
+:root {
+    --color-primary: #8B0000;
+    --color-primary-hover: #A52A2A;
+    --color-secondary: #6B2D2D;
+    --color-gold: #DCCB10;
+    --color-accent: #8B0000;
+    --color-white: #ffffff;
+    --color-light-gray: #f5f5f5;
+    --color-dark: #4A1515;
+    --color-brown: #8B4513;
+    --color-purple: #6b2d5c;
+    --color-church-bg: #fff8f8;
+    --color-church-header: linear-gradient(135deg, #fff8f8 0%, #fce8e8 50%, #f5e0e0 100%);
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 4px 20px rgba(0, 0, 0, 0.15);
+    --text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --color-blue-hommes: #5c3d5c;
+    --color-pink-femmes: #6b4a6b;
+    --color-jeunes-gradient: linear-gradient(135deg, #8B0000 0%, #6B2D2D 100%);
+    --color-purple-medias: #5a3d5a;
+    --color-yellow-juniors: #6b4a4a;
+    --color-teal-evangelisation: #5a4a4a;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+
+
+.text-center {
+    text-align: center;
+}
+

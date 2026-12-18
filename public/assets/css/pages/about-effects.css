@@ -1,0 +1,201 @@
+/* ==================================================
+   COMMENCER ICI : FOND IMAGES + TEXTE TRANSPARENT (zone Notre histoire)
+   ================================================== */
+
+.page-commencer-ici {
+  position: relative;
+  background: #0b0b12;
+}
+
+/* Fond avec 2 images fixes (1ère et 4ème) – visibles au scroll */
+.page-commencer-ici::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(rgba(10, 10, 18, 0.55), rgba(10, 10, 18, 0.55)),
+    url("../../images/visionremplacement2.jpeg") center / cover no-repeat,
+    url("../../images/visionremplacement1.jpeg") center / cover no-repeat;
+  background-attachment: fixed, fixed, fixed;
+  background-blend-mode: normal, overlay, overlay;
+}
+
+.page-commencer-ici::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.35));
+  pointer-events: none;
+}
+
+/* Zone Notre histoire : cartes de texte en “verre” */
+.page-commencer-ici .histoire-section,
+.page-commencer-ici .histoire-section .histoire-item-content {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+}
+
+.page-commencer-ici .histoire-section .container {
+  padding: 1.5rem;
+}
+
+.page-commencer-ici .histoire-section .histoire-item-content {
+  padding: 1.5rem;
+}
+
+.page-commencer-ici .histoire-section,
+.page-commencer-ici .histoire-section .histoire-item-content {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.page-commencer-ici .histoire-section h2,
+.page-commencer-ici .histoire-section h3,
+.page-commencer-ici .histoire-section .histoire-item-content h3 {
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.page-commencer-ici .histoire-section p,
+.page-commencer-ici .histoire-section .histoire-item-content p {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* Masquer toutes les images dans Notre histoire : uniquement textes + fond */
+.page-commencer-ici .histoire-section .histoire-item-image {
+  display: none !important;
+}
+
+/* Zone pasteur : photo en fond recouvrant toute la zone, texte lisible sans flou */
+.page-commencer-ici .pasteur-section {
+  background: transparent;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.page-commencer-ici .pasteur-section .container {
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+.page-commencer-ici .pasteur-card {
+  position: relative;
+  background: transparent;
+  min-height: 780px;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* La photo recouvre toute la zone (fond), nette */
+.page-commencer-ici .pasteur-image-side {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.page-commencer-ici .pasteur-image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Décale légèrement vers le haut pour éviter de couper la tête */
+  object-position: center top;
+  display: block;
+}
+
+/* Texte en overlay : fond semi-opaque sans blur pour garder la photo nette */
+.page-commencer-ici .pasteur-text-side {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: 0;
+  min-height: 780px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px 0 0 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  padding: 3rem 2.5rem;
+}
+
+.page-commencer-ici .pasteur-text-side .pasteur-name-large,
+.page-commencer-ici .pasteur-text-side .pasteur-bio {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.page-commencer-ici .pasteur-text-side .pasteur-name-large {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* ===================================
+   COMMENCER ICI - RESPONSIVE MOBILE
+   =================================== */
+@media (max-width: 600px) {
+  .page-commencer-ici::before {
+    background-attachment: scroll, scroll, scroll;
+  }
+
+  .page-commencer-ici .page-hero {
+    height: 300px;
+  }
+
+  .page-commencer-ici .page-hero-title {
+    font-size: 2rem;
+    padding: 0 1rem;
+  }
+
+  .page-commencer-ici .breadcrumbs {
+    flex-wrap: wrap;
+    font-size: 0.95rem;
+    padding: 0 1rem;
+  }
+
+  .page-commencer-ici .section-title-left {
+    font-size: 2rem;
+    white-space: normal;
+    margin-top: 2.5rem !important;
+  }
+
+  /* Responsivité des titres */
+  .page-commencer-ici .histoire-section h2.section-title-left {
+    font-size: 1.75rem;
+    line-height: 1.3;
+  }
+
+  .page-commencer-ici .histoire-section .histoire-item-content h3 {
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+
+  .page-commencer-ici .histoire-item {
+    grid-template-columns: 1fr;
+  }
+
+  .page-commencer-ici .histoire-item-right .histoire-item-content {
+    order: initial;
+  }
+
+  /* Pasteur : photo toujours en fond, texte en bloc au-dessus */
+  .page-commencer-ici .pasteur-card {
+    min-height: 480px;
+  }
+
+  .page-commencer-ici .pasteur-text-side {
+    max-width: 100%;
+    margin: 0;
+    min-height: 0;
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+  }
+}
+

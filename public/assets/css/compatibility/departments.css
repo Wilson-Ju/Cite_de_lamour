@@ -1,0 +1,328 @@
+/* Department Pages */
+.department-main {
+    padding: 4rem 0;
+    background: var(--color-light-gray);
+    min-height: 60vh;
+}
+
+.department-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.department-title {
+    font-size: 3rem;
+    color: var(--color-primary);
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.department-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.department-image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.department-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Department Hero Section */
+.department-hero {
+    background: var(--color-church-header);
+    padding: 4rem 0;
+}
+
+.department-hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.department-hero-title {
+    font-size: 4rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    margin-bottom: 2rem;
+    font-family: 'Georgia', serif;
+}
+
+.department-hero-description {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.department-hero-image {
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow-hover);
+}
+
+.department-hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Department Leaders Section */
+.department-leaders {
+    padding: 4rem 0;
+    background: var(--color-church-header);
+}
+
+.department-section-title {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: 3rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.leaders-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.leader-card {
+    background: var(--color-white);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.leader-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.leader-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 1.5rem;
+    border: 4px solid var(--color-primary);
+}
+
+.leader-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.leader-name {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.leader-role {
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* Department Vision Section */
+.department-vision {
+    padding: 4rem 0;
+    background: var(--color-church-header);
+}
+
+.vision-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.vision-text-block {
+    padding-right: 2rem;
+}
+
+.vision-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.vision-eligibility {
+    background: var(--color-white);
+    padding: 3rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.eligibility-icon {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eligibility-icon .fa-heart {
+    font-size: 3rem;
+    color: var(--color-primary);
+    position: relative;
+    z-index: 2;
+}
+
+.eligibility-icon .fa-cross {
+    font-size: 1.5rem;
+    color: var(--color-secondary);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+}
+
+.eligibility-title {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+
+.eligibility-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+.eligibility-list li {
+    padding: 0.75rem 0;
+    font-size: 1.1rem;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.eligibility-check {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+}
+
+/* Department Activities Section */
+.department-activities {
+    padding: 4rem 0;
+    background: #4B6070;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.activity-card {
+    background: var(--color-white);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.activity-image {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.activity-title {
+    font-size: 1.5rem;
+    color: var(--color-primary);
+    margin: 1.5rem 1.5rem 1rem;
+    font-weight: bold;
+}
+
+.activity-description {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #555;
+    margin: 0 1.5rem 1.5rem;
+}
+
+/* Department Join Section */
+.department-join {
+    padding: 4rem 0;
+}
+
+.join-buttons {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.btn-join {
+    padding: 1.2rem 3rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 2px solid transparent;
+}
+
+.btn-contact-dept {
+    background: var(--color-church-header);
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-contact-dept:hover {
+    background: var(--color-primary);
+    color: var(--color-white);
+    transform: translateY(-2px);
+}
+
+.btn-register-dept {
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-register-dept:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 0, 0, 0.3);
+}
+
+

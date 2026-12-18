@@ -1,0 +1,60 @@
+/* Pages images (Dieu t'aime, Recommencer à zéro, Assurance du salut) - sans titre */
+.page-standalone .page-images-title,
+.page-standalone .page-images-breadcrumb-current,
+.page-standalone .page-images-main h1 {
+  display: none !important;
+}
+.page-images-main { padding-top: 2rem; }
+.page-images-breadcrumb {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-text-muted, #555);
+}
+.page-images-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-accent, #8b4513);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0;
+}
+.page-images-back:hover { text-decoration: underline; }
+.page-images-breadcrumb-current {
+  font-size: 0.95rem;
+  color: var(--color-text-muted, #555);
+  margin: 0 0 1rem 0;
+}
+.page-images-breadcrumb a {
+  color: var(--color-accent, #8b4513);
+  text-decoration: none;
+}
+.page-images-breadcrumb a:hover { text-decoration: underline; }
+.page-images-title {
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.page-images-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.page-images-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+@media (max-width: 768px) {
+  .page-images-title { font-size: 1.5rem; }
+  .page-images-gallery { gap: 1.5rem; }
+}
+

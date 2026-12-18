@@ -1,0 +1,40 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# Dossiers temporaires
+node_modules/
+.env
+*.tmp
+.cache/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*_backup.*
+
+# Fichiers de configuration locale
+config.local.js
+.env.local
+
+# Fichiers de l'éditeur
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers de build (si vous en avez)
+dist/
+build/
+
+# Configuration privee, journaux et sauvegarde locale du refactoring
+/config/mail.php
+/config/admin.php
+/storage/admin/
+/storage/logs/*
+!/storage/logs/.gitkeep
+/.local/
+/vendor/

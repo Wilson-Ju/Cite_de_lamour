@@ -1,0 +1,598 @@
+/* =========================================================
+   PAGE MÃ‰DIAS â€” HERO
+========================================================= */
+.page-medias .department-hero {
+    background: var(--color-purple-medias) !important;
+}
+
+/* S'assurer que le hero section reste alignÃ© Ã  gauche comme tous les autres dÃ©partements */
+.page-medias .department-hero .section-presentation {
+    grid-template-columns: 1.2fr 1fr !important;
+    justify-items: start !important;
+    max-width: 1100px !important;
+}
+
+.page-medias .department-hero .section-text-content {
+    text-align: left !important;
+}
+
+/* Le dÃ©partement mÃ©dias utilise maintenant les styles globaux pour le label et le titre */
+/* Seul le background violet est spÃ©cifique au dÃ©partement */
+
+/* =========================================================
+   STRUCTURE DES SECTIONS
+========================================================= */
+.page-medias .department-main,
+.page-medias .department-vision,
+.page-medias .department-eligibility,
+.page-medias .department-join,
+.page-medias .department-leaders,
+.page-medias .department-teams {
+    background: #ffffff;
+}
+
+/* =========================================================
+   LABELS DE SECTION
+========================================================= */
+.page-medias .department-main .section-label,
+.page-medias .department-vision .section-label,
+.page-medias .department-eligibility .section-label,
+.page-medias .department-join .section-label,
+.page-medias .department-leaders .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 100px;
+    color: var(--color-purple-medias);
+    opacity: 0.5;
+}
+
+/* Label "Nos Ã©quipes" avec le mÃªme style que "Responsable" - Montserrat */
+.page-medias .department-teams .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #4a4a4a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 0.5rem !important;
+    opacity: 1 !important;
+}
+
+/* Le titre utilise la mÃªme police que tous les autres titres */
+/* Le titre utilise exactement le mÃªme style que "NOTRE VISION" - hÃ©rite du style global */
+.page-medias .department-teams .section-title-large {
+    margin-top: 0 !important;
+    margin-bottom: 1rem !important;
+    /* Tous les autres styles (font-family, font-weight, font-size, color, text-shadow, etc.) 
+       hÃ©ritent du style global .page-medias .section-title-large */
+}
+
+/* =========================================================
+   TITRES DE SECTION
+========================================================= */
+.page-medias .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 70px;
+    color: #8B0000;
+    line-height: 1;
+    margin-top: -65px;
+    text-shadow: 4px 4px 0 rgba(150, 150, 150, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    display: inline-block;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================================
+   TEXTE
+========================================================= */
+.page-medias .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: large;
+    color: #333;
+    max-width: 700px;
+    text-align: justify;
+}
+
+.page-medias .section-description strong {
+    color: #8B0000;
+}
+
+/* =========================================================
+   LEADERS
+========================================================= */
+.page-medias .department-leaders .leader-presentation{
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* =========================================================
+   SECTION RESPONSABLE â€“ STRUCTURE UNIFORME POUR TOUS LES DÃ‰PARTEMENTS
+========================================================= */
+.leader-section {
+    padding: 4rem 0;
+    background: #ffffff;
+}
+
+.leader-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: center;
+}
+
+/* --------- TEXTE Ã€ GAUCHE --------- */
+.leader-text {
+    position: relative;
+}
+
+.leader-label {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #333;
+    margin-bottom: 0.75rem;
+    opacity: 1;
+}
+
+/* Style uniforme pour le label RESPONSABLE dans la section leader-section */
+.leader-section .leader-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 32px !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    color: #1a1a1a !important;
+    opacity: 1 !important;
+}
+
+.leader-name {
+    position: relative;
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    text-transform: uppercase;
+    color: #8B0000;
+    line-height: 1;
+    margin: 0 0 1rem 0;
+    z-index: 1;
+    letter-spacing: 1px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* Nom en fond trÃ¨s clair derriÃ¨re (effet ghost/watermark) */
+.leader-name-ghost {
+    font-family: "Cal Sans", sans-serif;
+    font-size: 110px;
+    font-weight: 800;
+    color: rgba(0, 0, 0, 0.06);
+    position: absolute;
+    top: -20px;
+    left: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    text-transform: uppercase;
+    z-index: -1;
+    letter-spacing: 0.5px;
+}
+
+.leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.leader-bio {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: #333;
+    max-width: 520px;
+}
+
+/* --------- Responsable : titre AVANT la photo, puis photo, puis bio (pas d’overlay sur la photo) --------- */
+.leader-section {
+    display: flex;
+    justify-content: center;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+.leader-section .leader-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 480px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+}
+.leader-section .leader-text {
+    display: block;
+}
+.leader-section .leader-label {
+    display: block !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 1.25rem !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    color: #1a1a1a !important;
+    margin: 0 0 0.5rem 0 !important;
+    padding: 0 !important;
+}
+.leader-section .leader-name {
+    display: block !important;
+    position: relative !important;
+    color: #8B0000 !important;
+    font-family: "Cal Sans", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 2rem !important;
+    line-height: 1.25 !important;
+    margin: 0 0 0.5rem 0 !important;
+    padding: 0 !important;
+    text-transform: uppercase !important;
+}
+.leader-section .leader-name .leader-name-ghost {
+    display: none !important;
+}
+.leader-section .leader-role {
+    display: block !important;
+    color: #1a1a1a !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 0.95rem !important;
+    margin: 0 0 0 !important;
+    padding: 0 !important;
+    font-weight: 600;
+    white-space: nowrap !important;
+}
+.leader-section .leader-photo {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+.leader-section .leader-photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    aspect-ratio: 3 / 4;
+    width: 100%;
+    max-width: 420px;
+}
+.leader-section .leader-photo-card:hover {
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.leader-section .leader-photo-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.leader-section .leader-photo-card:hover img {
+    transform: scale(1.05);
+}
+.leader-section .leader-bio {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(0.875rem, 2vw, 1rem);
+    line-height: 1.6;
+    text-align: left;
+    z-index: 2;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.5));
+    pointer-events: none;
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    margin: 0 !important;
+    display: flex;
+    align-items: flex-end;
+}
+.leader-section .leader-photo-card:hover .leader-bio {
+    transform: translateY(0);
+}
+
+.leader-photo-card {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 3 / 4;
+    border-radius: 0 22px 22px 0;
+    overflow: hidden;
+    background: #f3f3f3;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+}
+
+.leader-photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Cadrage photo Anne-Esther (Juniors) â€“ Ã©viter de couper la tÃªte */
+.leader-photo-card.leader-anne-esther img {
+    object-position: center 25%;
+}
+
+/* Cadrage photo responsable Hommes (Dimitri Tchami) â€“ centrer sans couper la tÃªte */
+.leader-photo-card.leader-hommes img {
+    object-position: 40% 22%;
+}
+
+/* --------- VERSION MOBILE --------- */
+
+.page-medias .department-leaders .leader-text-content {
+    max-width: 600px;
+    flex: 1 1 500px;
+    text-align: left;
+}
+
+.page-medias .department-leaders .leader-image-wrapper {
+    flex: 1 1 500px;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Le leader-label utilise maintenant les styles globaux Montserrat */
+
+.page-medias .leader-name-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: #8B0000;
+    margin-top: -90px;
+}
+
+.page-medias .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: large;
+    color: #333;
+}
+
+/* =========================================================
+   Ã‰LIGIBILITÃ‰
+========================================================= */
+.page-medias .eligibility-list-simple {
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+.page-medias .eligibility-list-simple li {
+    color: #333;
+    text-align: left;
+}
+
+.page-medias .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-medias .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+/* =========================================================
+   BOUTON
+========================================================= */
+.page-medias .btn-contact-dept {
+    background: #4B6070;
+    color: #ffffff;
+    border: none;
+}
+
+.page-medias .btn-contact-dept:hover {
+    background: #3a4d5a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.3);
+}
+
+/* =========================================================
+   ACTIVITÃ‰S
+========================================================= */
+.page-medias .department-activities {
+    background: #4B6070;
+}
+
+.page-medias .activity-title,
+.page-medias .activity-description {
+    color: #ffffff;
+    text-align: justify;
+}
+
+/* =========================================================
+   SECTIONS SANS IMAGES - CENTRER LE CONTENU
+   (Sauf hero section et section join qui restent avec leur structure normale)
+========================================================= */
+.page-medias .department-main .section-presentation,
+.page-medias .department-vision .section-presentation,
+.page-medias .department-eligibility .section-presentation {
+    grid-template-columns: 1fr;
+    max-width: 900px;
+    justify-items: center;
+}
+
+.page-medias .department-main .section-text-content,
+.page-medias .department-vision .section-text-content,
+.page-medias .department-eligibility .section-text-content {
+    text-align: center;
+    width: 100%;
+}
+
+.page-medias .department-main .section-description,
+.page-medias .department-vision .section-description,
+.page-medias .department-eligibility .section-description {
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================================
+   Ã‰QUIPES MÃ‰DIAS
+========================================================= */
+.page-medias .department-teams {
+    padding: 5rem 0;
+    background: #ffffff;
+}
+
+/* Section teams centrÃ©e et uniforme avec les autres sections */
+.page-medias .department-teams .section-presentation {
+    grid-template-columns: 1fr;
+    max-width: 900px;
+    justify-items: center;
+}
+
+.page-medias .department-teams .section-text-content {
+    text-align: center;
+    width: 100%;
+}
+
+.page-medias .department-teams .section-description {
+    text-align: justify;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 4rem;
+}
+
+.teams-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 4rem;
+}
+
+.team-card {
+    background: rgba(107, 45, 45, 0.15) !important;
+    backdrop-filter: blur(25px) saturate(180%) brightness(1.0);
+    -webkit-backdrop-filter: blur(25px) saturate(180%) brightness(1.0);
+    border: 2px solid rgba(107, 45, 45, 0.2);
+    border-radius: 12px;
+    padding: 2.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    box-shadow: 0 1px 10px rgba(107, 45, 45, 0.15), 
+                0 1px 0 rgba(255, 255, 255, 0.2) inset;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(107, 45, 45, 0.25), 
+                0 1px 0 rgba(255, 255, 255, 0.2) inset;
+    border-color: rgba(107, 45, 45, 0.4);
+    background: rgba(107, 45, 45, 0.2) !important;
+}
+
+/* Styles spÃ©cifiques pour la page mÃ©dias - effet hover amÃ©liorÃ© */
+.page-medias .team-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.page-medias .team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 50px rgba(0, 0, 0, 0.10);
+}
+
+.team-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: #8B0000;
+    margin-bottom: 1.25rem;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.team-title .team-keyword {
+    display: block;
+    font-size: 0.75em;
+    color: var(--color-purple-medias);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.team-mission {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+    color: #4a4a4a;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.team-tasks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.team-tasks li {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.95rem;
+    color: #666;
+    padding: 0.75rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    line-height: 1.7;
+}
+
+.team-tasks li::before {
+    content: "\25B8";
+    position: absolute;
+    left: 0;
+    color: var(--color-purple-medias);
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.team-tasks li:hover {
+    color: #8B0000;
+    padding-left: 1.8rem;
+    transition: all 0.2s ease;
+}
+
+
+
+

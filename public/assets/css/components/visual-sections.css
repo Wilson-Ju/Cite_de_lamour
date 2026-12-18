@@ -1,0 +1,7 @@
+.visual-added-section { width: 100%; max-width: 100%; margin-inline: auto; padding: clamp(1.5rem, 5vw, 4rem) 1.25rem; background: #fbf6ef; color: #352027; box-sizing: border-box; overflow-wrap: anywhere; }
+.visual-added-content { width: min(100%, 1100px); margin: 0 auto; }
+.visual-added-content h2 { font: 700 clamp(1.6rem, 4vw, 2.8rem)/1.15 Georgia, serif; margin: 0 0 .8rem; }
+.visual-added-content p { font-size: 1.05rem; line-height: 1.6; margin: 0 0 1rem; }
+.visual-added-image { display: block; width: min(100%, 700px); max-height: 500px; object-fit: contain; background: #f2e4dc; border-radius: .55rem; margin: 1rem 0; }
+.visual-added-button { display: inline-block; padding: .7rem 1.2rem; color: #fff; background: #52212e; border-radius: .4rem; text-decoration: none; font-weight: 700; }
+.visual-text-highlight { display: inline !important; box-decoration-break: clone; -webkit-box-decoration-break: clone; color: #291b21 !important; }

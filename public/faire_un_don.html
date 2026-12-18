@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faire un don — Cité de l'amour</title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/pages/donation.css">
+</head>
+<body class="faire-don">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a class="logo" href="index.html" aria-label="Cité de l'amour — Accueil">
+                    <img src="assets/images/branding/logo.png" alt="Cité de l'amour Logo" class="logo-image">
+                </a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="commencer-ici.html" class="nav-link">Commencer ici</a>
+                    <a href="se-joindre.html" class="nav-link">Se joindre à nous</a>
+                    <a href="nouveaux-convertis.html" class="nav-link">Marcher avec Christ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+
+    <main class="donation-main">
+        <div class="donation-intro">
+            <h1>Faire un don par virement Interac</h1>
+            <p>Merci de votre générosité. Elle contribue à la réalisation de notre mission.</p>
+        </div>
+        <div class="donation-availability" id="donationAvailability" role="status" aria-live="polite">
+            <p id="donationAvailabilityMessage">Chargement des coordonnées de virement…</p>
+            <button type="button" class="donation-secondary" id="donationRetry" hidden>Réessayer</button>
+            <p class="donation-help" id="donationUnavailableContact" hidden><a href="se-joindre.html#contact">Contacter l’église</a></p>
+        </div>
+        <form class="donation-form" id="donationForm" method="post" action="api/donation.php">
+            <fieldset id="donationFields" disabled>
+            <legend>1. Préparer mon virement</legend>
+            <p class="donation-required">Le montant est obligatoire. Votre nom est facultatif et sert à préparer le message du virement.</p>
+            <div class="donation-name-fields">
+                <div class="donation-field">
+                    <label for="donationFirstName">Prénom (facultatif)</label>
+                    <input id="donationFirstName" type="text" name="prenom" autocomplete="given-name" maxlength="50">
+                </div>
+                <div class="donation-field">
+                    <label for="donationLastName">Nom (facultatif)</label>
+                    <input id="donationLastName" type="text" name="nom" autocomplete="family-name" maxlength="50">
+                </div>
+            </div>
+            <div class="donation-field">
+                <label for="donationAmount">Montant du don en dollars canadiens (CAD) *</label>
+                <input id="donationAmount" type="text" name="don" inputmode="decimal" maxlength="12" placeholder="25,00" aria-describedby="donationAmountHelp" required>
+                <p class="donation-help" id="donationAmountHelp">Indiquez un montant positif, avec au maximum deux décimales, par exemple 25,50.</p>
+            </div>
+            <div class="donation-status" id="donationStatus" role="status" aria-live="polite" tabindex="-1" hidden></div>
+            <button type="submit" class="donation-submit">Afficher les instructions Interac</button>
+            <p class="donation-help">Vos renseignements servent uniquement à préparer ce récapitulatif et restent dans votre navigateur.</p>
+            </fieldset>
+            <p class="donation-help donation-contact">Une question ? <a href="se-joindre.html#contact">Contactez l’église</a>.</p>
+            <noscript><p class="donation-help">Activez JavaScript pour afficher les coordonnées Interac ou contactez l’église.</p></noscript>
+        </form>
+        <section class="donation-instructions" id="donationInstructions" aria-labelledby="donationInstructionsTitle" hidden>
+            <h2 id="donationInstructionsTitle" tabindex="-1">2. Effectuer le virement dans votre banque</h2>
+            <p>Ouvrez votre application bancaire habituelle et choisissez Virement Interac. Utilisez les coordonnées ci-dessous.</p>
+            <div class="donation-transfer-field">
+                <label for="interacRecipient">Bénéficiaire</label>
+                <input id="interacRecipient" readonly>
+            </div>
+            <div class="donation-transfer-field">
+                <label for="interacEmail">Adresse de réception</label>
+                <div class="donation-copy-row">
+                    <input id="interacEmail" readonly>
+                    <button type="button" class="donation-secondary" data-copy-target="interacEmail" data-copy-label="Adresse" aria-label="Copier l’adresse de réception">Copier</button>
+                </div>
+            </div>
+            <div class="donation-transfer-field">
+                <label for="interacAmount">Montant en dollars canadiens (CAD)</label>
+                <div class="donation-copy-row">
+                    <input id="interacAmount" readonly>
+                    <button type="button" class="donation-secondary" data-copy-target="interacAmount" data-copy-label="Montant" aria-label="Copier le montant en dollars canadiens">Copier</button>
+                </div>
+            </div>
+            <div class="donation-transfer-field">
+                <label for="interacMessage">Message à joindre au virement</label>
+                <div class="donation-copy-row">
+                    <input id="interacMessage" readonly>
+                    <button type="button" class="donation-secondary" data-copy-target="interacMessage" data-copy-label="Message" aria-label="Copier le message du virement">Copier</button>
+                </div>
+            </div>
+            <p class="donation-copy-feedback" id="donationCopyFeedback" role="status" aria-live="polite" hidden></p>
+            <p class="donation-deposit" id="interacDepositInstructions"></p>
+            <p>Vérifiez les coordonnées et le montant dans votre banque avant de confirmer le virement.</p>
+            <p class="donation-payment-note">Ce récapitulatif ne déclenche aucun virement et ne confirme pas la réception d’un don. Conservez la confirmation fournie par votre banque.</p>
+            <button type="button" class="donation-secondary" id="donationEdit">Modifier le montant ou le nom</button>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Header avec logo et titre -->
+            <div class="footer-header">
+                <div class="footer-logo">
+                    <img src="assets/images/branding/logo.png" alt="Cité de l'amour Logo" class="logo-image">
+                </div>
+                <h2 class="footer-title">CITÉ DE L'AMOUR</h2>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Contenu principal -->
+            <div class="footer-main">
+                <!-- Section gauche - Restons connectés -->
+                <div class="footer-newsletter">
+                    <h3 class="footer-section-title">RESTONS CONNECTÉS</h3>
+                </div>
+
+                <!-- Colonnes de liens -->
+                <div class="footer-links-grid">
+                    <div class="footer-column">
+                        <h3>L'ÉGLISE</h3>
+                        <a href="commencer-ici.html">Commencer ici</a>
+                        <a href="index.html#vision">Notre vision</a>
+                        <a href="index.html#evenements">Nos événements</a>
+                        <a href="index.html#programs">Nos programmes</a>
+                    </div>
+                    <div class="footer-column">
+                        <h3>DÉPARTEMENTS</h3>
+                        <a href="departement-jeunes-adultes.html">Jeunes adultes</a>
+                        <a href="departement-hommes.html">Hommes</a>
+                        <a href="departement-femmes.html">Femmes</a>
+                        <a href="departement-ados.html">Ados</a>
+                        <a href="departement-juniors.html">Juniors</a>
+                        <a href="departement-chorale.html">Groupe de louange</a>
+                        <a href="departement-intercession.html">Intercession</a>
+                        <a href="departement-groupe-pastoral.html">Conseil pastoral</a>
+                        <a href="departement-evangelisation.html">Évangélisation</a>
+                        <a href="departement-medias.html">Médias</a>
+                    </div>
+                    <div class="footer-column">
+                        <h3>S'IMPLIQUER</h3>
+                        <a href="se-joindre.html">Se joindre à nous</a>
+                        <a href="faire_un_don.html">Faire un don</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adresse -->
+            <div class="footer-address-section">
+                <div class="footer-address">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=727%20Avenue%20Royale%2C%20Qu%C3%A9bec%2C%20QC%20G1E%201Z1">727, avenue Royale<br>Québec, QC G1E 1Z1</a>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Slogan -->
+            <div class="footer-slogan-section">
+                <p class="footer-slogan">Cité de l'Amour – Là où l'amour transforme des vies</p>
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p class="footer-copyright">&copy; 2025 CITÉ DE L'AMOUR</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@lacitedelamour?si=c95knlQON0_hjLZd" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/citedelamour?igsh=MTJ5eHZlYWY4YWcxaw==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1KYkeJiemi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@citedelamour?_r=1&_t=ZS-92ZyAVWSCTR" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="assets/js/pages/donation.js"></script>
+    <script type="module" src="assets/js/features/page-content.js"></script>
+</body>
+</html>

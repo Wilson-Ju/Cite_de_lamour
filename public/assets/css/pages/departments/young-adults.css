@@ -1,0 +1,262 @@
+/* =========================================================
+   Styles pour page des jeunes adultes â€“ DÃ©gradÃ© bleu-bordeaux
+========================================================= */
+
+
+/* Styles pour page des jeunes adultes - DÃ©gradÃ© bleu-bordeaux */
+.page-jeunes-adultes .department-hero {
+    background: var(--color-jeunes-gradient);
+}
+
+.page-jeunes-adultes .department-hero .section-label {
+    color: #ffffff;
+}
+
+.page-jeunes-adultes .department-hero .section-title-hero {
+    color: #ffffff;
+    font-size: 7.5rem;
+}
+
+.page-jeunes-adultes .department-hero .section-description {
+    color: #ffffff;
+}
+
+.page-jeunes-adultes .department-main {
+    background: #ffffff;
+}
+
+.page-jeunes-adultes .department-leaders {
+    background: #ffffff;
+    padding: 5rem 0;
+}
+
+.page-jeunes-adultes .department-leaders .leader-presentation {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.page-jeunes-adultes .department-leaders .leader-text-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+.page-jeunes-adultes .department-leaders .leader-image-wrapper {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.page-jeunes-adultes .department-leaders .leader-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Responsive pour la section des responsables des jeunes adultes */
+
+
+.page-jeunes-adultes .department-vision {
+    background: #ffffff;
+}
+
+.page-jeunes-adultes .department-eligibility {
+    background: #ffffff;
+}
+
+.page-jeunes-adultes .department-join {
+    background: #ffffff;
+}
+
+.page-jeunes-adultes .department-activities {
+    background: #4B6070;
+}
+
+.page-jeunes-adultes .section-title-large {
+    color: #8B0000;
+}
+
+.page-jeunes-adultes .section-description {
+    color: #333;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.page-jeunes-adultes .department-vision .section-description {
+    font-size: 1.5rem;
+    line-height: 1.9;
+}
+
+.page-jeunes-adultes .department-main .section-description {
+    font-size: 1.4rem;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.page-jeunes-adultes .department-main .section-image-wrapper {
+    background: transparent !important;
+    overflow: visible !important;
+}
+
+.page-jeunes-adultes .activity-image {
+    height: 450px !important;
+    min-height: 450px;
+    aspect-ratio: 16/9;
+}
+
+.page-jeunes-adultes .activity-image img {
+    object-fit: cover;
+    object-position: center 30% !important;
+}
+
+.page-jeunes-adultes .leader-image-wrapper img {
+    object-position: center 30% !important;
+}
+
+.page-jeunes-adultes .section-description strong {
+    color: #8B0000;
+}
+
+.page-jeunes-adultes .leader-label {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 0.75rem;
+    color: #333;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.page-jeunes-adultes .leader-name-large {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 900;
+    font-size: 4.5rem;
+    color: #8B0000;
+    line-height: 1;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.page-jeunes-adultes .leader-name-decorative {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 5.5rem;
+    font-weight: 900;
+    color: rgba(150, 150, 150, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: -1;
+    font-family: "Montserrat", sans-serif;
+}
+
+.page-jeunes-adultes .vision-video {
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 16 / 9;
+    background: #17222a;
+    border-radius: 12px;
+}
+
+.page-jeunes-adultes .vision-video video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.page-jeunes-adultes .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.page-jeunes-adultes .department-leaders .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.05rem;
+    color: #333;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.page-jeunes-adultes .eligibility-list-simple li {
+    color: #333;
+}
+
+.page-jeunes-adultes .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-jeunes-adultes .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+.page-jeunes-adultes .btn-contact-dept {
+    background: #4B6070;
+    color: #ffffff;
+    border: none;
+}
+
+.page-jeunes-adultes .btn-contact-dept:hover {
+    background: #3a4d5a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.3);
+}
+
+.page-jeunes-adultes .activity-title {
+    color: #ffffff;
+}
+
+.page-jeunes-adultes .activity-description {
+    color: #ffffff;
+    text-align: justify;
+}
+
+.activity-sublist {
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+}
+
+.activity-sublist li {
+    color: #ffffff;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    padding-left: 1.5rem;
+    position: relative;
+    margin-bottom: 0.8rem;
+}
+
+.activity-sublist li::before {
+    content: "\2022";
+    position: absolute;
+    left: 0;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.page-jeunes-adultes .activity-sublist li {
+    color: #ffffff;
+}
+
+.page-jeunes-adultes .activity-sublist li::before {
+    color: #ffffff;
+}
+

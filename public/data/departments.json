@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Jeunes adultes",
+        "url": "departement-jeunes-adultes.html",
+        "image": "assets/images/jeunes1.jpeg",
+        "description": "Communauté pour les jeunes adultes de 18 à 25 ans"
+    },
+    {
+        "id": 2,
+        "name": "Hommes",
+        "url": "departement-hommes.html",
+        "image": "assets/images/les hommes1.jpeg",
+        "description": "Ministère dédié aux hommes"
+    },
+    {
+        "id": 3,
+        "name": "Femmes",
+        "url": "departement-femmes.html",
+        "image": "assets/images/femmes1.jpg",
+        "description": "Ministère dédié aux femmes"
+    },
+    {
+        "id": 4,
+        "name": "Ados",
+        "url": "departement-ados.html",
+        "image": "assets/images/cultedudimanche.png",
+        "description": "Programmes pour les adolescents"
+    },
+    {
+        "id": 5,
+        "name": "Juniors",
+        "url": "departement-juniors.html",
+        "image": "assets/images/junior1.jpeg",
+        "description": "Programmes pour les enfants et juniors"
+    },
+    {
+        "id": 6,
+        "name": "Chorale",
+        "url": "departement-chorale.html",
+        "image": "assets/images/chorale01.jpg",
+        "description": "Ministère de la musique et de la louange"
+    },
+    {
+        "id": 7,
+        "name": "Intercession",
+        "url": "departement-intercession.html",
+        "image": "assets/images/intercession.jpg",
+        "description": "Ministère de prière et d'intercession"
+    },
+    {
+        "id": 8,
+        "name": "Groupe pastoral",
+        "url": "departement-groupe-pastoral.html",
+        "image": "assets/images/SOUTIEN PASTORAL.jpg",
+        "description": "Soutien et accompagnement pastoral"
+    },
+    {
+        "id": 9,
+        "name": "Évangélisation",
+        "url": "departement-evangelisation.html",
+        "image": "assets/images/EVANGELISATION3.jpeg",
+        "description": "Partage de l'Évangile dans notre communauté"
+    },
+    {
+        "id": 10,
+        "name": "Médias",
+        "url": "departement-medias.html",
+        "image": "assets/images/departementacceuil.jpeg",
+        "description": "Ministère des médias et de la communication"
+    }
+]

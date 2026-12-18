@@ -1,0 +1,731 @@
+/* Department Pages */
+.department-main {
+    padding: 5rem 0;
+    background: #ffffff;
+}
+
+.page-hommes .department-main {
+    background: #ffffff;
+}
+
+/* Style rÃ©utilisable pour toutes les sections */
+.section-presentation {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.section-presentation-reverse {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.section-presentation-reverse .section-text-content {
+    order: 2;
+}
+
+.section-presentation-reverse .section-image-wrapper {
+    order: 1;
+}
+
+.section-text-content {
+    position: relative;
+}
+
+/* Animations professionnelles et subtiles (keyframes en bas du fichier) */
+
+/* =========================================================
+   Style inspirÃ© de l'image pour la section HERO
+   Fond violet foncÃ© + Label script gris clair + Titre blanc gras
+========================================================= */
+
+/* Style global pour le hero section de tous les dÃ©partements */
+body[class*="page-"] .department-hero {
+    background: #583a7a !important;
+    padding: 10rem 0 6rem !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+/* Exception pour la page juniors - utilise la couleur harmonisÃ©e */
+.page-juniors .department-hero {
+    background: var(--color-yellow-juniors) !important;
+}
+
+/* Container pour le label et le titre avec positionnement relatif */
+body[class*="page-"] .department-hero .section-text-content {
+    position: relative !important;
+}
+
+/* Label "DÃ©partement" avec le mÃªme style que "Notre vision" - positionnÃ© derriÃ¨re le titre avec effet d'ombre */
+body[class*="page-"] .department-hero .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #c0c0c0 !important;
+    text-transform: uppercase !important;
+    opacity: 1 !important;
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 15px !important;
+    letter-spacing: 2px !important;
+    display: block !important;
+    visibility: visible !important;
+    position: relative !important;
+    z-index: 1 !important;
+    line-height: 1 !important;
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
+    width: 100% !important;
+    text-shadow: 2px 2px 0 rgba(60, 60, 60, 0.3) !important;
+}
+
+/* Titre du dÃ©partement en blanc, gras, grande police sans-serif, devant le label avec effet d'ombre */
+body[class*="page-"] .department-hero .section-title-hero {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 100px !important;
+    color: #FFFFFF !important;
+    text-transform: uppercase !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1 !important;
+    letter-spacing: 2px !important;
+    position: relative !important;
+    z-index: 2 !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    text-shadow: 3px 3px 0 rgba(80, 80, 80, 0.4) !important;
+}
+
+/* Sous-titre du dÃ©partement (ex: "LES PSALMISTES DU SEIGNEUR") */
+body[class*="page-"] .department-hero .section-subtitle-hero {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 42px !important;
+    color: #FFFFFF !important;
+    text-transform: uppercase !important;
+    margin-top: 10px !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 3px !important;
+    position: relative !important;
+    z-index: 2 !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    text-shadow: 2px 2px 0 rgba(60, 60, 60, 0.3) !important;
+}
+
+/* Titre du dÃ©partement en blanc, gras, grande police sans-serif, devant le label */
+body[class*="page-"] .department-hero .section-title-hero {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 100px !important;
+    color: #FFFFFF !important;
+    text-transform: uppercase !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1 !important;
+    letter-spacing: 2px !important;
+    position: relative !important;
+    z-index: 2 !important;
+    background-color: transparent !important;
+    background: transparent !important;
+}
+
+/* Description en blanc */
+body[class*="page-"] .department-hero .section-description {
+    color: #FFFFFF !important;
+    font-family: "Montserrat", sans-serif !important;
+}
+
+/* Responsive pour le hero */
+
+
+
+/* =========================================================
+   Style inspirÃ© de l'image pour les titres des sections
+   Label gris foncÃ© + Titre rouge avec effet d'ombre
+========================================================= */
+
+/* Style pour les labels (petit texte gris foncÃ©) - AppliquÃ© Ã  toutes les pages SAUF hero */
+/* Style uniforme pour TOUS les labels de section dans TOUS les dÃ©partements */
+body[class*="page-"] .department-main .section-label,
+body[class*="page-"] .department-vision .section-label,
+body[class*="page-"] .department-eligibility .section-label,
+body[class*="page-"] .department-join .section-label,
+body[class*="page-"] .department-leaders .leader-label,
+body[class*="page-"] .department-teams .section-label,
+.department-main .section-label,
+.department-vision .section-label,
+.department-eligibility .section-label,
+.department-join .section-label,
+.department-leaders .leader-label,
+.department-teams .section-label,
+.page-hommes .department-main .section-label,
+.page-hommes .department-vision .section-label,
+.page-hommes .department-eligibility .section-label,
+.page-hommes .department-join .section-label,
+.page-femmes .department-main .section-label,
+.page-femmes .department-vision .section-label,
+.page-femmes .department-eligibility .section-label,
+.page-femmes .department-join .section-label,
+.page-jeunes-adultes .department-main .section-label,
+.page-jeunes-adultes .department-vision .section-label,
+.page-jeunes-adultes .department-eligibility .section-label,
+.page-jeunes-adultes .department-join .section-label,
+.page-medias .department-main .section-label,
+.page-medias .department-vision .section-label,
+.page-medias .department-eligibility .section-label,
+.page-medias .department-join .section-label,
+.page-medias .department-teams .section-label,
+.page-ados .department-main .section-label,
+.page-ados .department-vision .section-label,
+.page-ados .department-eligibility .section-label,
+.page-ados .department-join .section-label,
+.page-juniors .department-main .section-label,
+.page-juniors .department-vision .section-label,
+.page-juniors .department-eligibility .section-label,
+.page-juniors .department-join .section-label,
+.page-chorale .department-main .section-label,
+.page-chorale .department-vision .section-label,
+.page-chorale .department-eligibility .section-label,
+.page-chorale .department-join .section-label,
+.page-intercession .department-main .section-label,
+.page-intercession .department-vision .section-label,
+.page-intercession .department-eligibility .section-label,
+.page-intercession .department-join .section-label,
+.page-pastoral .department-main .section-label,
+.page-pastoral .department-leaders .section-label,
+.page-evangelisation .department-main .section-label,
+.page-evangelisation .department-vision .section-label,
+.page-evangelisation .department-eligibility .section-label,
+.page-evangelisation .department-join .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #1a1a1a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 0.5rem !important;
+    opacity: 1 !important;
+    font-style: normal !important;
+}
+
+/* Style pour les titres principaux (grand texte rouge avec effet d'ombre) - AppliquÃ© Ã  toutes les pages */
+body[class*="page-"] .department-main .section-title-large,
+body[class*="page-"] .department-vision .section-title-large,
+body[class*="page-"] .department-eligibility .section-title-large,
+body[class*="page-"] .department-leaders .leader-name-large,
+.department-main .section-title-large,
+.department-vision .section-title-large,
+.department-eligibility .section-title-large,
+.department-join .section-title-large,
+.department-leaders .leader-name-large {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 85px !important;
+    color: #8B0000 !important;
+    line-height: 1 !important;
+    margin-top: 0 !important;
+    margin-bottom: 1rem !important;
+    position: relative !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    display: inline-block !important;
+    text-shadow: 4px 4px 0 rgba(150, 150, 150, 0.3) !important;
+}
+
+/* Responsive pour les titres */
+
+
+
+/* =========================================================
+   Styles pour page des hommes
+========================================================= */
+
+.page-hommes .department-hero {
+    background: #8B0000;
+    padding: 10rem 0 6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.page-hommes .department-hero .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 150px;
+    color: #ffffff;
+    opacity: 0.5;
+}
+
+.page-hommes .department-hero .section-title-hero {
+    margin-top: -100px;
+    font-family: "Cal Sans", sans-serif;
+    font-style: normal;
+    font-size: 7.5rem;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.page-hommes .department-hero .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    max-width: 720px;
+    text-align: justify;
+}
+
+/* =========================================================
+   Sections gÃ©nÃ©rales
+========================================================= */
+
+.page-hommes .department-main,
+.page-hommes .department-leaders,
+.page-hommes .department-vision,
+.page-hommes .department-eligibility,
+.page-hommes .department-join {
+    background: #ffffff;
+}
+
+.page-hommes .department-activities {
+    background: #4B6070;
+}
+
+/* =========================================================
+   Labels manuscrits
+========================================================= */
+
+.page-hommes .department-main .section-label,
+.page-hommes .department-vision .section-label,
+.page-hommes .department-eligibility .section-label,
+.page-hommes .department-join .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 95px;
+    color: #4593e7;
+    opacity: 0.4;
+}
+
+/* =========================================================
+   Titres & textes
+========================================================= */
+
+.page-hommes .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 80px;
+    color: #8B0000;
+    line-height: 1;
+    margin-top: -65px !important;
+}
+
+.page-hommes .department-main .section-description,
+.page-hommes .department-vision .section-description,
+.page-hommes .department-join .section-description,
+.page-hommes .department-eligibility .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    font-size: large;
+    max-width: 700px;
+    text-align: justify;
+}
+
+.page-hommes .section-description strong {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Leaders
+========================================================= */
+
+.page-hommes .department-leaders {
+    padding: 6rem 2rem;
+}
+
+.page-hommes .department-leaders .leader-presentation {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.page-hommes .department-leaders .leader-text-content {
+    max-width: 600px;
+    flex: 1 1 500px;
+    text-align: left;
+}
+
+.page-hommes .department-leaders .leader-image-wrapper {
+    flex: 1 1 500px;
+    max-width: 900px;
+    height: 900px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-hommes .department-leaders .leader-image-wrapper img {
+    width: 150%;
+    height: 120%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.page-hommes .leader-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 95px;
+    color: #52bdef;
+    opacity: 0.4;
+}
+
+.page-hommes .leader-name-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: #8B0000;
+    margin-top: -90px;
+}
+
+.page-hommes .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    color: var(--color-blue-hommes);
+}
+
+
+/* =========================================================
+   Ã‰ligibilitÃ©
+========================================================= */
+
+.page-hommes .eligibility-list-simple {
+    margin-top: 2rem;
+}
+
+.page-hommes .eligibility-list-simple li {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.page-hommes .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-hommes .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Bouton
+========================================================= */
+
+.page-hommes .btn-contact-dept {
+    font-family: "Montserrat", sans-serif;
+    background: #4B6070;
+    color: #ffffff;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.page-hommes .btn-contact-dept:hover {
+    background: #3a4d5a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.3);
+}
+
+/* =========================================================
+   ActivitÃ©s
+========================================================= */
+
+.page-hommes .activity-title {
+    font-family: "Cal Sans", sans-serif;
+    color: #ffffff;
+}
+
+.page-hommes .activity-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    text-align: justify;
+}
+
+
+/* =========================================================
+   Styles pour page des femmes â€“ Rose harmonisÃ©
+========================================================= */
+
+.page-femmes .department-hero {
+    background: var(--color-pink-femmes);
+    padding: 10rem 0 6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.page-femmes .department-hero .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 150px;
+    color: #ffffff;
+    opacity: 0.5;
+}
+
+.page-femmes .department-hero .section-title-hero {
+    margin-top: -100px;
+    font-family: "Cal Sans", sans-serif;
+    font-size: 7.5rem;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.page-femmes .department-hero .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    max-width: 720px;
+    text-align: justify;
+}
+
+/* =========================================================
+   Sections gÃ©nÃ©rales
+========================================================= */
+
+.page-femmes .department-main,
+.page-femmes .department-leaders,
+.page-femmes .department-vision,
+.page-femmes .department-eligibility,
+.page-femmes .department-join {
+    background: #ffffff;
+}
+
+.page-femmes .department-activities {
+    background: #4B6070;
+}
+
+/* =========================================================
+   Labels manuscrits
+========================================================= */
+
+.page-femmes .department-main .section-label,
+.page-femmes .department-vision .section-label,
+.page-femmes .department-eligibility .section-label,
+.page-femmes .department-join .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #1a1a1a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    opacity: 1 !important;
+}
+
+/* =========================================================
+   Titres
+========================================================= */
+
+.page-femmes .department-main .section-title-large,
+.page-femmes .department-join .section-title-large,
+.page-femmes .department-vision .section-title-large,
+.page-femmes .department-eligibility .section-title-large {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 85px !important;
+    line-height: 1 !important;
+    margin-top: 0 !important;
+    color: #8B0000 !important;
+    text-transform: uppercase !important;
+}
+
+.page-femmes .department-join .section-description {
+    font-family: "Montserrat", sans-serif !important;
+    color: #1a1a1a !important;
+    font-size: 1.1rem !important;
+    line-height: 1.6 !important;
+}
+
+.page-femmes .department-leaders .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 700;
+    font-size: 50px;
+    color: #8B0000;
+}
+
+/* =========================================================
+   Textes
+========================================================= */
+
+.page-femmes .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    font-size: large;
+    max-width: 700px;
+    text-align: justify;
+}
+
+.page-femmes .section-description strong {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Images de section
+========================================================= */
+
+.page-femmes .section-image-wrapper {
+    width: 110%;
+    height: 620px;
+    overflow: hidden;
+    border-radius: 0 20px 20px 0;
+    background: #f0f0f0;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-femmes .section-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =========================================================
+   Leaders â€“ CORRIGÃ‰
+========================================================= */
+
+.page-femmes .department-leaders {
+    padding: 6rem 2rem;
+}
+
+.page-femmes .department-leaders .leader-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+}
+
+.page-femmes .department-leaders .leader-text {
+    max-width: 600px;
+    flex: 1 1 500px;
+    text-align: left;
+}
+
+.page-femmes .department-leaders .leader-image-wrapper {
+    flex: 1 1 500px;
+    max-width: 600px;
+    height: 600px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-femmes .department-leaders .leader-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.page-femmes .leader-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 95px;
+    color: #8B0000;
+    opacity: 0.7;
+}
+
+.page-femmes .leader-name-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: #8B0000;
+    margin-top: -90px;
+}
+
+.page-femmes .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    color: var(--color-pink-femmes);
+}
+
+/* =========================================================
+   Ã‰ligibilitÃ©
+========================================================= */
+
+.page-femmes .eligibility-list-simple li {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.page-femmes .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-femmes .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Bouton
+========================================================= */
+
+.page-femmes .btn-contact-dept {
+    font-family: "Montserrat", sans-serif;
+    background: #4B6070 !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 1rem 2.5rem;
+    border-radius: 10px !important;
+    transition: all 0.3s ease;
+}
+
+.page-femmes .btn-contact-dept:hover {
+    background: #3a4d5a !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.4);
+}
+
+/* =========================================================
+   ActivitÃ©s
+========================================================= */
+
+.page-femmes .activity-title {
+    font-family: "Cal Sans", sans-serif;
+    color: #ffffff;
+}
+
+.page-femmes .activity-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    text-align: justify;
+}
+

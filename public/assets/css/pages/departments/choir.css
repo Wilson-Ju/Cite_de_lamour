@@ -1,0 +1,342 @@
+/* =========================================================
+   Styles pour page de la chorale 
+========================================================= */
+
+.page-chorale .department-hero {
+    position: relative;
+    background: rgb(96, 5, 22);
+    padding: 10rem 0 6rem;
+    overflow: hidden;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.page-chorale .section-image-wrapper {
+    width: 110%;
+    height: 620px;
+    overflow: hidden;
+    border-radius: 0 20px 20px 0;
+    background: #f0f0f0;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-chorale .department-hero .section-image-wrapper {
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+    border-radius: 0 20px 20px 0;
+    background: #f0f0f0;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-chorale .department-hero .section-label {
+    font-family: "Corinthia", cursive;
+    font-size: 9.5rem;
+    font-style: normal;
+    text-transform: none;
+    color: #ffffff;
+    opacity: 0.5;
+}
+
+.page-chorale .department-hero .section-title-hero {
+    margin-top: -100px;
+    font-family: "Cal Sans", sans-serif;
+    font-style: normal;
+    font-size: 5rem;
+    line-height: 1;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.page-chorale .department-hero .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    color: #ffffff;
+    max-width: 600px;
+    text-align: justify;
+}
+
+/* =========================================================
+   Sections gÃ©nÃ©rales
+========================================================= */
+
+.page-chorale .department-main,
+.page-chorale .department-leaders,
+.page-chorale .department-vision,
+.page-chorale .department-eligibility,
+.page-chorale .department-join {
+    background: #ffffff;
+}
+
+.page-chorale .department-activities {
+    background: #4B6070;
+}
+
+/* =========================================================
+   Labels manuscrits
+========================================================= */
+
+.page-chorale .department-main .section-label,
+.page-chorale .department-vision .section-label,
+.page-chorale .department-eligibility .section-label,
+.page-chorale .department-join .section-label {
+    font-family: "Corinthia", cursive;
+    font-style: normal;
+    text-transform: none;
+    color: #531a1a;
+    opacity: 0.5;
+}
+
+.page-chorale .department-main .section-label {
+    font-size: 8rem;
+}
+
+.page-chorale .department-vision .section-label,
+.page-chorale .department-eligibility .section-label,
+.page-chorale .department-join .section-label {
+    font-size: 8rem;
+}
+
+/* =========================================================
+   Titres & textes
+========================================================= */
+
+.page-chorale .department-main .section-title-large,
+.page-chorale .department-vision .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: rgb(96, 5, 22);
+    line-height: 1;
+    margin-top: -100px !important;
+}
+
+.page-chorale .department-eligibility .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 1;
+    color: rgb(96, 5, 22);
+    margin-top: -100px !important;
+}
+
+.page-chorale .department-join .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 800;
+    font-size: 90px;
+    color: rgb(96, 5, 22);
+    line-height: 5rem;
+    line-height: 1;
+    margin-top: -90px !important;
+}
+
+.page-chorale .department-main .section-description,
+.page-chorale .department-vision .section-description,
+.page-chorale .department-join .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: #333;
+    font-size: large;
+    max-width: 700px;
+    text-align: justify;
+}
+
+.page-chorale .section-description strong {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Leaders
+========================================================= */
+
+.page-chorale .department-leaders .leader-label {
+    font-family: "Corinthia", cursive;
+    font-style: normal;
+    font-size: 8rem;
+    color: #531a1a;
+    opacity: 0.5;
+}
+
+.page-chorale .leader-name-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: rgb(96, 5, 22);
+    margin-top: -125px;
+}
+
+.page-chorale .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: #333;
+}
+
+.page-chorale .department-leaders .leader-presentation {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.page-chorale .department-leaders .leader-text-content {
+    max-width: 600px;
+    flex: 1 1 500px;
+    text-align: left;
+}
+
+.page-chorale .department-leaders .leader-image-wrapper {
+    flex: 1 1 500px;
+    max-width: 900px;
+    height: 700px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-chorale .department-leaders .leader-image-wrapper img {
+    width: 150%;
+    height: 120%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* =========================================================
+   Ã‰ligibilitÃ©
+========================================================= */
+
+.page-chorale .eligibility-list-simple {
+    margin-top: 2rem;
+}
+
+.page-chorale .eligibility-list-simple li {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.page-chorale .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-chorale .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Bouton
+========================================================= */
+
+.page-chorale .btn-contact-dept {
+    font-family: "Montserrat", sans-serif;
+    background: #4B6070;
+    color: #ffffff;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.page-chorale .btn-contact-dept:hover {
+    background: #3a4d5a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.3);
+}
+
+
+/* =========================================================
+   ACTIVITÃ‰S
+========================================================= */
+.page-chorale .department-activities {
+    background: #4B6070;
+}
+
+.page-chorale .activity-title,
+.page-chorale .activity-description {
+    color: #ffffff;
+    text-align: justify;
+}
+
+/* =========================================================
+   IMAGES Dâ€™ACTIVITÃ‰S â€” STYLE MODERNE
+========================================================= */
+.page-chorale .activity-image {
+    position: relative;
+    padding: 8px;
+    border-radius: 25px;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(255, 255, 255, 0.05) 100%
+    );
+
+    border: 3px solid rgba(255, 255, 255, 0.3);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2),
+        0 5px 15px rgba(0, 0, 0, 0.1);
+
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-chorale .activity-image::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+
+    border-radius: 25px;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.1)
+    );
+
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.4s ease;
+}
+
+.page-chorale .activity-image:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: rgba(255, 255, 255, 0.5);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.3),
+        0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.page-chorale .activity-image:hover::before {
+    opacity: 1;
+}
+
+.page-chorale .activity-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: contain;
+    object-position: center;
+
+    border-radius: 20px;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-chorale .activity-image:hover img {
+    transform: scale(1.05);
+}
+

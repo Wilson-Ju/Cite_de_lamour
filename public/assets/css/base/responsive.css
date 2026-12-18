@@ -1,0 +1,111 @@
+/* ============================================================
+   RESPONSIVITÉ – Tous types d'appareils (mobile, tablette, desktop)
+   ============================================================ */
+
+/* Images fluides partout */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Tablette et petit desktop (1024px) */
+@media (max-width: 1024px) {
+  .container { padding: 0 1.25rem; }
+  .header-content { font-size: 16px; }
+  .logo img { height: 72px; }
+  .footer-main { gap: 2rem; }
+  .footer-links-grid { gap: 1.5rem; margin-left: 2rem; }
+  .nouveaux-convertis-main { padding: 3rem 0 4rem; }
+  .nouveaux-convertis-big-title { font-size: clamp(1.75rem, 4.5vw, 3rem); padding: 1rem 1.5rem; }
+  .page-images-gallery { max-width: 100%; padding: 0 0.5rem; }
+}
+
+/* Tablette portrait / grand mobile (768px) */
+@media (max-width: 768px) {
+  .container { padding: 0 1rem; }
+  .logo img { height: 64px; }
+  .nav-link { font-size: 0.95rem; padding: 0.4rem 0.5rem; }
+  .footer-main { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; text-align: center; }
+  .footer-links-grid { grid-template-columns: minmax(0, 1fr); margin-left: 0; gap: 1.5rem; justify-items: center; }
+  .footer-column, .footer-address, .footer-title { min-width: 0; overflow-wrap: anywhere; }
+  .footer-newsletter { align-items: center; }
+  .footer-address-section { text-align: center; }
+  .footer-address-section .footer-address { justify-content: center; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .nouveaux-convertis-main { padding: 2.5rem 0 3.5rem; min-height: 50vh; }
+  .nouveaux-convertis-big-title {
+    font-size: clamp(1.5rem, 5vw, 2.25rem);
+    padding: 0.9rem 1.25rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.05em;
+    max-width: 95%;
+  }
+  .nouveaux-convertis-title { font-size: 1.75rem; }
+  .nouveaux-convertis-intro { font-size: 1rem; padding: 0 0.5rem; }
+  .nouveaux-convertis-links { max-width: 100%; padding: 0 0.25rem; gap: 1rem; }
+  .nouveaux-convertis-card { padding: 1rem 1.25rem; gap: 0.75rem; }
+  .nouveaux-convertis-card-icon { width: 42px; height: 42px; font-size: 1.1rem; }
+  .nouveaux-convertis-card-title { font-size: 1rem; }
+  .nouveaux-convertis-visit { margin-top: 2rem; margin-bottom: 1.5rem; }
+  .page-images-main { padding-top: 1.5rem; }
+  .page-images-breadcrumb { font-size: 0.85rem; }
+  .page-images-back { padding: 0.4rem 0; font-size: 0.9rem; }
+  .page-images-gallery { gap: 1.25rem; padding: 0 0.25rem; }
+}
+
+/* Mobile (600px) */
+@media (max-width: 600px) {
+  .container { padding: 0 0.875rem; }
+  .logo img { height: 56px; }
+  .header-content { gap: 0.5rem; }
+  .nav { flex-wrap: wrap; justify-content: flex-end; }
+  .nav-link { font-size: 0.9rem; }
+  .footer-column h3 { font-size: 0.9rem; margin-bottom: 1rem; }
+  .footer-column a { font-size: 0.85rem; }
+  .footer-slogan { font-size: 1rem; }
+  .footer-slogan-section { padding: 0.5rem 1rem; }
+  .nouveaux-convertis-big-title {
+    font-size: clamp(1.35rem, 5.5vw, 1.85rem);
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.25rem;
+    border-width: 3px;
+  }
+  .nouveaux-convertis-title { font-size: 1.5rem; }
+  .nouveaux-convertis-card { padding: 0.875rem 1rem; flex-wrap: wrap; }
+  .nouveaux-convertis-card-title { font-size: 0.95rem; min-width: 0; }
+  .nouveaux-convertis-visit-link { padding: 0.5rem 1rem; font-size: 0.95rem; }
+  .page-images-gallery { gap: 1rem; }
+}
+
+/* Petit mobile (480px) */
+@media (max-width: 480px) {
+  .container { padding: 0 0.75rem; }
+  .logo img { height: 48px; }
+  .footer-title { font-size: 1.4rem; }
+  .footer-logo img { height: 48px; }
+  .footer-header { flex-wrap: wrap; }
+  .nouveaux-convertis-big-title {
+    font-size: clamp(1.2rem, 6vw, 1.6rem);
+    padding: 0.6rem 0.875rem;
+    letter-spacing: 0.03em;
+    max-width: 100%;
+  }
+  .nouveaux-convertis-title { font-size: 1.35rem; }
+  .nouveaux-convertis-intro { font-size: 0.95rem; }
+  .nouveaux-convertis-card { padding: 0.75rem 0.875rem; gap: 0.6rem; }
+  .nouveaux-convertis-card-icon { width: 38px; height: 38px; font-size: 1rem; }
+  .nouveaux-convertis-card-title { font-size: 0.9rem; }
+  .page-images-back { font-size: 0.85rem; }
+  .page-images-gallery img { border-radius: 6px; }
+}
+
+/* Très petit mobile (360px et moins) */
+@media (max-width: 360px) {
+  .container { padding: 0 0.5rem; }
+  .logo img { height: 44px; }
+  .nouveaux-convertis-big-title { font-size: 1.15rem; padding: 0.5rem 0.75rem; }
+  .nouveaux-convertis-title { font-size: 1.2rem; }
+  .nouveaux-convertis-card-title { font-size: 0.85rem; }
+  body { font-size: 15px; }
+}
+

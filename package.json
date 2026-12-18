@@ -1,0 +1,25 @@
+{
+  "name": "cite-de-lamour",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev/serve.mjs",
+    "start": "node tools/dev/serve.mjs",
+    "dev:static": "node tools/dev/serve.mjs --static",
+    "check": "node tools/checks/check-project.mjs",
+    "test:donations": "node --test tools/checks/interac.test.mjs && php tools/checks/interac.test.php",
+    "build": "npm run check && node tools/build/build-site.mjs",
+    "dev:vue": "vite --config experiments/vue/vite.config.js",
+    "build:vue": "vite build --config experiments/vue/vite.config.js",
+    "preview:vue": "vite preview --config experiments/vue/vite.config.js"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.0.0"
+  }
+}

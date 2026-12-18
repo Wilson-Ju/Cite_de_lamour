@@ -1,0 +1,96 @@
+/* ========== LEGACY / COMPATIBILITY â€“ NE PAS MODIFIER ========== */
+.vision-card {
+    background: var(--color-white);
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.vision-icon {
+    font-size: 3rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+}
+.event-card {
+    min-width: 320px;
+    background: var(--color-white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+.event-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.event-content { padding: 1.5rem; }
+.event-date {
+    display: inline-block;
+    background: var(--color-secondary);
+    color: var(--color-white);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.event-time { color: #666; margin-bottom: 0.5rem; }
+.event-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+.event-description { color: #666; margin-bottom: 1rem; line-height: 1.6; }
+.btn-detail {
+    background: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    transition: background 0.3s;
+}
+.btn-detail:hover { background: var(--color-primary-hover); }
+
+/* Media query pour footer sur écrans de moins de 426px */
+@media (max-width: 450px) {
+    
+    section .hero-content .hero-title {
+        font-size: 20px;
+    }
+
+    section .container .section-title {
+        font-size: 30px;
+    }
+    
+    /* Masquer les liens "Commencer ici" et "Se joindre à nous" dans le header */
+    .nav:has(.menu-toggle) .nav-link[href="commencer-ici.html"],
+    .nav:has(.menu-toggle) .nav-link[href="se-joindre.html"] {
+        display: none !important;
+    }
+    
+    /* Réduire la taille du logo à 60px */
+    .header .header-content .logo img,
+    .header .header-content .logo-image {
+        height: 60px !important;
+        width: auto;
+    }
+    
+    /* Modifier vision-text-block pour écrans < 450px */
+    .vision .vision-text-block {
+        display: block !important;
+        width: 100%;
+        text-align: center;
+        margin: 0;
+    }
+}
+

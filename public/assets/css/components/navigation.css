@@ -1,0 +1,290 @@
+/* Dropdown Menu */
+.dropdown-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 2000;
+    display: none;
+    align-items: stretch;
+    justify-content: flex-end;
+    backdrop-filter: blur(3px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.dropdown-menu.active {
+    display: flex;
+    opacity: 1;
+}
+
+.dropdown-menu-content {
+    background: rgba(139, 0, 0, 0.75);
+    backdrop-filter: blur(20px);
+    width: 100%;
+    max-width: 600px;
+    height: 100vh;
+    padding: 0;
+    box-shadow: -5px 0 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    border-left: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-menu.active .dropdown-menu-content {
+    transform: translateX(0);
+}
+
+.dropdown-menu-header {
+    background: transparent;
+    padding: 2rem 2rem 1.5rem;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-menu-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.dropdown-menu-close {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.dropdown-menu-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+.dropdown-menu-body {
+    padding: 3rem 2rem;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    align-content: start;
+    min-height: 0;
+}
+
+.dropdown-menu-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.dropdown-menu-section-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0;
+    border-bottom: none;
+    line-height: 1.2;
+}
+
+.dropdown-menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-menu-list li {
+    margin-bottom: 0;
+}
+
+.dropdown-menu-link {
+    display: block;
+    padding: 0.5rem 0;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+    font-size: 0.95rem;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+    line-height: 1.6;
+}
+
+.dropdown-menu-link:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.dropdown-menu-link i {
+    display: none;
+}
+
+.dropdown-menu-footer {
+    padding: 1.5rem 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    flex-shrink: 0;
+    margin-top: auto;
+}
+
+.dropdown-menu-footer-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.dropdown-menu-footer-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-family: "Montserrat", sans-serif;
+    transition: color 0.3s ease;
+}
+
+.dropdown-menu-footer-link:hover {
+    color: #ffffff;
+}
+
+.dropdown-menu-social {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.dropdown-menu-social a {
+    color: #FFD700;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+}
+
+.dropdown-menu-social a:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+/* EmpÃªcher le scroll du body quand le menu est ouvert */
+body.menu-open {
+    overflow: hidden;
+}
+
+/* Responsive pour mobile */
+
+/* Mobile Menu */
+.menu-toggle {
+    cursor: pointer;
+}
+
+/* Responsive Event Cards */
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 1.5rem 0 1rem;
+    }
+
+    .logo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .logo-curves {
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo-cite,
+    .logo-amour {
+        font-size: 1.5rem !important;
+    }
+
+    .footer-logo-content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-logo .logo-cite,
+    .footer-logo .logo-amour {
+        font-size: 1.5rem !important;
+    }
+
+    .social-text {
+        font-size: 0.9rem;
+        padding: 0 1rem;
+    }
+
+    .footer-social {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .header-social {
+        display: none;
+    }
+
+    .page-hero-title {
+        font-size: 2rem;
+    }
+
+    .histoire-content,
+    .pasteur-content {
+        grid-template-columns: 1fr;
+    }
+
+    .pasteur-image {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .mission-card {
+        min-width: 280px;
+    }
+
+    .pasteur-buttons {
+        flex-direction: column;
+    }
+
+    .btn-pasteur {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .departments-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .dept-image {
+        height: 180px;
+    }
+}
+
+

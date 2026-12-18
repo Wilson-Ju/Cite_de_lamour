@@ -1,0 +1,259 @@
+/* Présentation historique de l’en-tête sur ordinateur. Sur mobile, les photos suivent le texte. */
+@media (min-width: 769px) {
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-image-wrapper {
+    display: none !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-presentation {
+    display: block !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-presentation .section-text-content {
+    max-width: 100% !important;
+  }
+}
+
+/* ===== Pages départements : réduire les titres sur mobile ===== */
+@media (max-width: 768px) {
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-title-hero {
+    font-size: 2.25rem !important;
+    line-height: 1.2 !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-subtitle-hero {
+    font-size: 1.35rem !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-label {
+    font-size: 1rem !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-hero .section-description {
+    font-size: 0.95rem !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-main .section-title-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-vision .section-title-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-eligibility .section-title-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-join .section-title-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-leaders .section-title-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-leaders .leader-name-large,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-teams .section-title-large {
+    font-size: 1.65rem !important;
+    line-height: 1.25 !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .section-label,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-main .section-label,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-vision .section-label,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-eligibility .section-label,
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-join .section-label {
+    font-size: 0.9rem !important;
+  }
+  body[class*="page-"]:not(.page-commencer-ici):not(.page-join) .department-activities .activity-title {
+    font-size: 1.25rem !important;
+  }
+}
+
+/* Correction encodage : puces listes (remplace caractères corrompus âœ", â€¢, â–¸) */
+.eligibility-list-simple li::before {
+  content: '\2713' !important;
+}
+.activity-sublist li::before {
+  content: "\2022" !important;
+}
+.team-tasks li::before {
+  content: "\25B8" !important;
+}
+
+/* ===== Responsables : réduire titres + noms, sous-titre sur une ligne ===== */
+.leader-section .leader-label,
+body[class*="page-"] .department-leaders .leader-label {
+  font-size: 1.25rem !important;
+}
+.leader-name {
+  font-size: 2.5rem !important;
+}
+/* Ne pas surcharger la carte responsable (éviter superposition des titres) */
+.leader-section .leader-layout .leader-name {
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem) !important;
+}
+.leader-section .leader-name-ghost,
+.leader-name-ghost {
+  font-size: 3rem !important;
+}
+.leader-name-large {
+  font-size: 2.5rem !important;
+}
+body[class*="page-"] .department-leaders .section-title-large {
+  font-size: 2rem !important;
+}
+.leader-role {
+  white-space: nowrap !important;
+  font-size: 0.95rem !important;
+}
+.page-hommes .leader-name-large {
+  font-size: 2.5rem !important;
+}
+
+@media (max-width: 768px) {
+  body[class^="page-"] :is(.department-hero, .department-main, .department-vision, .department-eligibility, .department-activities, .department-join, .department-leaders) {
+    padding-block: 2rem !important;
+  }
+
+  :is(.department-hero, .department-main, .department-vision, .department-eligibility, .department-leaders, .department-teams, .department-join) .section-title-large {
+    margin-top: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  :is(.department-hero, .department-main, .department-vision, .department-eligibility, .department-activities, .department-join) :is(.section-description, .activity-description) {
+    text-align: start;
+    line-height: 1.65;
+  }
+
+  .department-activities .activity-block .activity-content {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1rem;
+    padding-inline: 0;
+  }
+
+  :is(.department-hero, .department-main, .department-vision, .department-eligibility, .department-join) .section-presentation {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.25rem !important;
+    padding-inline: 0 !important;
+  }
+
+  :is(.department-hero, .department-main, .department-vision, .department-eligibility, .department-join) .section-presentation > .section-text-content,
+  .department-activities .activity-content > .activity-text {
+    order: -1;
+    min-width: 0;
+  }
+
+  body[class^="page-"] .department-hero .section-presentation > .section-image-wrapper,
+  :is(.department-main, .department-vision, .department-eligibility, .department-join) .section-presentation > .section-image-wrapper,
+  .department-activities .activity-block .activity-content > .activity-image {
+    display: block !important;
+    width: 100%;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto !important;
+    border-radius: 1rem;
+    order: 1;
+    animation: none !important;
+    transform: none !important;
+    opacity: 1;
+  }
+
+  :is(.section-presentation > .section-image-wrapper, .activity-content > .activity-image) img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-height: 26rem;
+    object-fit: contain !important;
+  }
+
+  .department-join .section-image-wrapper {
+    padding: 1rem;
+  }
+
+  .page-jeunes-adultes .section-presentation > .confraternite-photos {
+    display: grid !important;
+    gap: .75rem;
+  }
+
+  .page-jeunes-adultes .confraternite-photos img {
+    position: static !important;
+    inset: auto !important;
+  }
+
+  .department-join .btn-join {
+    min-height: 44px;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .page-pastoral :is(.section-text-content, .leader-text-content, .activity-text) {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .page-pastoral :is(.section-label, .leader-role, .activity-title) {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  .page-medias .department-teams .teams-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .page-medias .department-teams .team-card {
+    min-width: 0;
+    padding: clamp(1rem, 5vw, 2rem);
+    overflow-wrap: anywhere;
+  }
+
+  .page-intercession .department-activities .activity-block,
+  .page-intercession .department-activities .activity-block .activity-content {
+    max-width: 100% !important;
+    transform: none !important;
+    animation: none;
+    opacity: 1;
+  }
+
+  .page-intercession .department-activities .activity-block .activity-content {
+    padding: 1.25rem !important;
+  }
+
+  .page-intercession .department-activities .activity-description {
+    font-size: 1rem !important;
+    overflow-wrap: anywhere;
+  }
+
+  .leader-section .leader-role {
+    white-space: normal !important;
+  }
+
+  .leader-section .leader-layout .leader-text {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .leader-section .leader-name,
+  .department-leaders .leader-name {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  .page-chorale .department-vision .section-presentation {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+
+  .page-chorale .department-vision .section-text-content {
+    padding-inline: 0 !important;
+  }
+
+  :is(.page-chorale, .page-jeunes-adultes) .vision-images-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    height: auto !important;
+    margin-block: 1rem;
+  }
+
+  :is(.page-chorale, .page-jeunes-adultes) .vision-images-grid .vision-image-card {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 3 / 4;
+    transform: none !important;
+  }
+
+  :is(.page-chorale, .page-jeunes-adultes) .vision-image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+

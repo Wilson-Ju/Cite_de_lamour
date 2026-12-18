@@ -1,0 +1,378 @@
+/* =========================================================
+   PAGE INTERCESSION â€“ INDIGO HARMONISÃ‰
+========================================================= */
+
+/* =========================================================
+   HERO â€“ STRUCTURE COMPLÃˆTE
+========================================================= */
+
+.page-intercession .department-hero {
+    position: relative;
+    padding: 10rem 0 6rem;
+    overflow: hidden;
+}
+
+.page-intercession .department-hero .section-label {
+    font-family: "Corinthia", cursive;
+    font-style: normal;
+    text-transform: none;
+    font-size: 8.5rem;
+    opacity: 0.5;
+}
+
+.page-intercession .department-hero .section-title-hero {
+    font-family: "Cal Sans", sans-serif;
+    color: #ec9397;
+    font-size: 7rem;
+    margin-top: -130px;
+    z-index: 2;
+}
+
+.page-intercession .department-hero .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #1a1a1a !important;
+    font-size: 1.2rem !important;
+    line-height: 1.8 !important;
+    font-weight: 400 !important;
+    max-width: 900px;
+    text-align: justify !important;
+}
+
+/* =========================================================
+   LABELS MANUSCRITS (SECTIONS INTERNES)
+========================================================= */
+
+.page-intercession .department-main .section-label,
+.page-intercession .department-vision .section-label,
+.page-intercession .department-eligibility .section-label,
+.page-intercession .department-join .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #1a1a1a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    opacity: 1 !important;
+}
+
+.page-intercession .department-vision .section-label,
+.page-intercession .department-eligibility .section-label,
+.page-intercession .department-join .section-label,
+.page-intercession .department-main .section-label {
+    font-size: 22px !important;
+}
+
+/* =========================================================
+   TITRES PRINCIPAUX
+========================================================= */
+
+.page-intercession .department-main .section-title-large,
+.page-intercession .department-vision .section-title-large,
+.page-intercession .department-eligibility .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    color: #ec9397;
+    font-weight: 900;
+    font-size: 80px;
+    margin-top: -100px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    line-height: 5rem;
+    text-align: center !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+.page-intercession .department-join .section-title-large {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 900 !important;
+    font-size: 85px !important;
+    color: #8B0000 !important;
+    text-transform: uppercase !important;
+    margin-top: 0 !important;
+    line-height: 1 !important;
+}
+
+/* =========================================================
+   TEXTES
+========================================================= */
+
+.page-intercession .department-join {
+    background: #ffffff !important;
+}
+
+.page-intercession .department-vision {
+    background: #ffffff !important;
+}
+
+.page-intercession .department-main {
+    padding: 10rem 0 6rem !important;
+}
+
+
+.page-intercession .department-join .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    line-height: 1.8 !important;
+    max-width: 900px;
+    color: #1a1a1a !important;
+    text-align: justify !important;
+}
+
+.page-intercession .btn-contact-dept {
+    background: #4B6070 !important;
+    color: #ffffff !important;
+    border: none !important;
+}
+
+.page-intercession .btn-contact-dept:hover {
+    background: #3a4d5a !important;
+    color: #ffffff !important;
+}
+
+
+.page-intercession .department-vision .section-description{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    max-width: 900px;
+    line-height: 1.8 !important;
+    color: #1a1a1a !important;
+    text-align: justify !important;
+}
+
+.page-intercession .department-main .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    line-height: 1.8 !important;
+    color: #1a1a1a !important;
+    text-align: justify !important;
+}
+
+.page-intercession .department-eligibility .section-description {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem !important;
+    line-height: 1.8 !important;
+    color: #1a1a1a !important;
+    text-align: justify !important;
+}
+
+/* Listes d'Ã©ligibilitÃ© pour la page intercession */
+.page-intercession .eligibility-list-simple li {
+    font-family: "Montserrat", sans-serif !important;
+    font-size: 26px !important;
+    line-height: 1.9 !important;
+    color: #1a1a1a !important;
+    margin-bottom: 1.5rem !important;
+}
+
+/* =========================================================
+   ACTIVITÃ‰S â€” IMAGES (HÃ‰RITÃ‰ES DE CHORALE)
+========================================================= */
+
+.page-intercession .department-eligibility .section-image-wrapper,
+.page-intercession .department-main .section-image-wrapper{
+    flex: 1 1 800px;
+    max-width: 1200px;
+    height: 600px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-intercession .department-hero .section-image-wrapper {
+    flex: 1 1 800px;
+    max-width: 1200px;
+    height: 600px;
+    width: 500px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-intercession .department-vision .section-image-wrapper {
+    flex: 1 1 800px;
+    max-width: 1200px;
+    width: 500px;
+    height: 1150px;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeInRight 0.8s ease-out 0.3s both;
+    transition: transform 0.3s ease;
+}
+
+.page-intercession .activity-image {
+    border-radius: 25px !important;
+    overflow: hidden;
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.2),
+        0 5px 15px rgba(0, 0, 0, 0.1) !important;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(255, 255, 255, 0.05) 100%
+    );
+    padding: 8px;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-intercession .activity-image::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.4),
+        rgba(255, 255, 255, 0.1)
+    );
+    border-radius: 25px;
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.4s ease;
+}
+
+.page-intercession .activity-image:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+.page-intercession .activity-image:hover::before {
+    opacity: 1;
+}
+
+.page-intercession .activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 20px !important;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-intercession .activity-image:hover img {
+    transform: scale(1.05);
+}
+
+/* =========================================================
+   PROTECTION DES POST-IT (PRIORITÃ‰ MAX)
+========================================================= */
+
+.page-intercession .activity-content .activity-image {
+    all: unset;
+}
+
+
+/* =========================================================
+   POST-IT â€“ BLOCS & ANIMATIONS (INCHANGÃ‰S)
+========================================================= */
+
+/* Bloc */
+.page-intercession .activity-block {
+    margin: 0 !important;
+    padding: 0 !important;
+    border-bottom: none !important;
+    perspective: 1000px;
+    opacity: 0;
+    animation: postItAppear 0.8s ease-out forwards;
+}
+
+.page-intercession .activity-block:nth-child(1) { animation-delay: 0.1s; }
+.page-intercession .activity-block:nth-child(2) { animation-delay: 0.3s; }
+.page-intercession .activity-block:nth-child(3) { animation-delay: 0.5s; }
+
+/* Contenu post-it */
+.page-intercession .activity-content {
+    background: #d6d9f0 !important;
+    padding: 3rem 2.5rem !important;
+    max-width: 900px !important;
+    margin: 0 auto 1.5rem !important;
+    border-radius: 5px !important;
+    position: relative;
+    transform: rotate(-2deg) translateX(-10px);
+    border: 2px solid rgba(107, 45, 45, 0.1) !important;
+    border-top: 3px solid rgba(107, 45, 45, 0.2) !important;
+    box-shadow:
+        0 6px 12px rgba(0,0,0,.15),
+        0 2px 4px rgba(0,0,0,.1),
+        inset 0 1px 0 rgba(255,255,255,.3) !important;
+    animation: postItSettle 0.6s ease-out forwards;
+}
+
+/* ---------- VARIATIONS POST-IT ---------- */
+.page-intercession .activity-block:nth-child(1) .activity-content {
+    background: #d1d6ed !important;
+    transform: rotate(-2.5deg) translateX(-15px) translateY(5px);
+    animation: postItSettle1 0.6s ease-out 0.5s forwards;
+}
+
+.page-intercession .activity-block:nth-child(2) .activity-content {
+    background: #f5d6d6 !important;
+    transform: rotate(2.2deg) translateX(12px) translateY(-3px);
+    border-color: rgba(139,0,0,.1) !important;
+    border-top-color: rgba(139,0,0,.2) !important;
+    animation: postItSettle2 0.6s ease-out 0.7s forwards;
+}
+
+.page-intercession .activity-block:nth-child(3) .activity-content {
+    animation: postItSettle3 0.6s ease-out 0.9s forwards;
+}
+
+/* ---------- PUNAISES ---------- */
+.page-intercession .activity-content::before {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    transform: translateX(-50%) scale(0);
+    border-radius: 50%;
+    background: radial-gradient(circle, #8B0000 0%, #4B0000 100%);
+    box-shadow: 0 2px 4px rgba(0,0,0,.3);
+    animation: pinAppear 0.3s ease-out 1s forwards;
+    z-index: 10;
+}
+
+/* ---------- HOVER ---------- */
+.page-intercession .activity-content:hover {
+    transform: rotate(0) translateY(-5px) !important;
+}
+
+/* ---------- TEXTE ---------- */
+.page-intercession .activity-text {
+    margin: 0 !important;
+}
+
+.page-intercession .activity-title {
+    font-family: "Cal Sans", sans-serif;
+    line-height: 1.3 !important;
+    color: #332d2d !important;
+    font-size: 42px !important;
+    font-weight: 900 !important;
+}
+
+.page-intercession .activity-description {
+    font-family: "Montserrat";
+    font-size: 26px !important;
+    line-height: 1.9 !important;
+    color: #555 !important;
+    line-height: 1.6;
+}
+
+

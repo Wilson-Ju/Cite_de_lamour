@@ -1,0 +1,9 @@
+{
+  "name": "cite-de-lamour/site",
+  "description": "Dépendance du diagnostic SMTP optionnel",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "phpmailer/phpmailer": "7.0.2"
+  }
+}

@@ -1,0 +1,18 @@
+/* ============================================================
+   Survol des événements : afficher complètement l'affiche
+   ============================================================ */
+
+/* Animation douce pour le bloc d'informations de l'événement */
+.event-info-overlay {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Au survol : cacher le dégradé et le bloc texte pour voir l'image entière */
+.event-card-new:hover .event-overlay-gradient {
+  opacity: 0 !important;
+}
+
+.event-card-new:hover .event-info-overlay {
+  opacity: 0;
+  transform: translateY(100%);
+}

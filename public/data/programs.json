@@ -1,0 +1,50 @@
+[
+    {
+        "id": 6,
+        "name": "Matinées de grâce",
+        "day": "Tous les matins",
+        "icon": "pray",
+        "image": "assets/images/intercession.jpg",
+        "time": "de 6 h 30 à 7 h · 30 min"
+    },
+    {
+        "id": 1,
+        "name": "Cultes de célébration",
+        "day": "Dimanche",
+        "icon": "church",
+        "image": "assets/images/visionremplacement2.jpeg",
+        "time": "de 9h30 à 11h45"
+    },
+    {
+        "id": 2,
+        "name": "Cultes d'enseignement",
+        "day": "Vendredi",
+        "icon": "church",
+        "image": "assets/images/beal2.jpeg",
+        "time": "de 18h30 à 20h30"
+    },
+    {
+        "id": 3,
+        "name": "École Biblique de l'Amour",
+        "day": "Mardi",
+        "icon": "users",
+        "image": "assets/images/ETUDEBIBLIQUE.jpeg",
+        "time": "de 19h à 20h30"
+    },
+    {
+        "id": 4,
+        "name": "Rencontres Hommes/Femmes",
+        "day": "Mercredi (1 sur 2)",
+        "icon": "user-friends",
+        "image": "assets/images/comfrat.jpeg",
+        "time": "de 19h à 20h30"
+    },
+    {
+        "id": 5,
+        "name": "Cellules de maison",
+        "day": "Mercredi (1 sur 2)",
+        "icon": "home",
+        "image": "assets/images/communautaires.jpg",
+        "time": "de 19h à 20h30"
+    }
+]

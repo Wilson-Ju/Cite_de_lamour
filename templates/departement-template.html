@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{DEPARTMENT_NAME}} - Cité de l'amour</title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header department-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/images/branding/logo.png" alt="Cité de l'amour Logo" class="logo-image">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                    <a href="commencer-ici.html" class="nav-link">Commencer ici</a>
+                    <a href="se-joindre.html" class="nav-link">Se joindre à nous</a>
+                    <a href="#menu" class="nav-link menu-toggle" id="menuToggle">
+                        Menu <i class="fas fa-bars"></i>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu" id="dropdownMenu">
+        <div class="dropdown-menu-content">
+            <h3 class="dropdown-menu-title">= Menu =</h3>
+            <ul class="dropdown-menu-list">
+                <li><a href="departement-jeunes-adultes.html" class="dropdown-menu-link">
+                    Jeunes adultes
+                </a></li>
+                <li><a href="departement-hommes.html" class="dropdown-menu-link">
+                    Hommes
+                </a></li>
+                <li><a href="departement-femmes.html" class="dropdown-menu-link">
+                    Femmes
+                </a></li>
+                <li><a href="departement-ados.html" class="dropdown-menu-link">
+                    Ados
+                </a></li>
+                <li><a href="departement-juniors.html" class="dropdown-menu-link">
+                    Juniors
+                </a></li>
+                <li><a href="departement-chorale.html" class="dropdown-menu-link">
+                    Groupe de louange
+                </a></li>
+                <li><a href="departement-intercession.html" class="dropdown-menu-link">
+                    Intercession
+                </a></li>
+                <li><a href="departement-groupe-pastoral.html" class="dropdown-menu-link">
+                    Conseil pastoral
+                </a></li>
+                <li><a href="departement-evangelisation.html" class="dropdown-menu-link">
+                    Évangélisation
+                </a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="department-hero">
+        <div class="container">
+            <div class="department-hero-content">
+                <div class="department-hero-text">
+                    <h1 class="department-hero-title">{{DEPARTMENT_NAME}}</h1>
+                    <p class="department-hero-description">
+                        {{DEPARTMENT_DESCRIPTION}}
+                    </p>
+                </div>
+                <div class="department-hero-image">
+                    <img src="{{DEPARTMENT_IMAGE}}" alt="{{DEPARTMENT_NAME}}">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Les responsables Section -->
+    <section class="department-leaders">
+        <div class="container">
+            <h2 class="department-section-title">Les responsables</h2>
+            <div class="leaders-grid">
+                <div class="leader-card">
+                    <div class="leader-image">
+                        <img src="{{LEADER1_IMAGE}}" alt="{{LEADER1_NAME}}">
+                    </div>
+                    <div class="leader-info">
+                        <h3 class="leader-name">{{LEADER1_NAME}}</h3>
+                        <p class="leader-role">{{LEADER1_ROLE}}</p>
+                    </div>
+                </div>
+                <div class="leader-card">
+                    <div class="leader-image">
+                        <img src="{{LEADER2_IMAGE}}" alt="{{LEADER2_NAME}}">
+                    </div>
+                    <div class="leader-info">
+                        <h3 class="leader-name">{{LEADER2_NAME}}</h3>
+                        <p class="leader-role">{{LEADER2_ROLE}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre vision Section -->
+    <section class="department-vision">
+        <div class="container">
+            <div class="vision-content">
+                <div class="vision-text-block">
+                    <h2 class="department-section-title">Notre vision</h2>
+                    <p class="vision-text">
+                        {{VISION_TEXT}}
+                    </p>
+                </div>
+                <div class="vision-eligibility">
+                    <div class="eligibility-icon">
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-cross"></i>
+                    </div>
+                    <h3 class="eligibility-title">Qui peut rejoindre ce département ?</h3>
+                    <ul class="eligibility-list">
+                        {{ELIGIBILITY_ITEMS}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos activités Section -->
+    <section class="department-activities">
+        <div class="container">
+            <h2 class="department-section-title">Nos activités</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ACTIVITY1_IMAGE}}" alt="{{ACTIVITY1_TITLE}}">
+                    </div>
+                    <h3 class="activity-title">{{ACTIVITY1_TITLE}}</h3>
+                    <p class="activity-description">{{ACTIVITY1_DESCRIPTION}}</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ACTIVITY2_IMAGE}}" alt="{{ACTIVITY2_TITLE}}">
+                    </div>
+                    <h3 class="activity-title">{{ACTIVITY2_TITLE}}</h3>
+                    <p class="activity-description">{{ACTIVITY2_DESCRIPTION}}</p>
+                </div>
+                <div class="activity-card">
+                    <div class="activity-image">
+                        <img src="{{ACTIVITY3_IMAGE}}" alt="{{ACTIVITY3_TITLE}}">
+                    </div>
+                    <h3 class="activity-title">{{ACTIVITY3_TITLE}}</h3>
+                    <p class="activity-description">{{ACTIVITY3_DESCRIPTION}}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rejoindre Section -->
+    <section class="department-join">
+        <div class="container">
+            <h2 class="department-section-title">Rejoindre ce département</h2>
+            <div class="join-buttons">
+                <button class="btn-join btn-contact-dept">
+                    Nous contacter
+                </button>
+                <button class="btn-join btn-register-dept">
+                    S'inscrire / Rejoindre
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Header avec logo et titre -->
+            <div class="footer-header">
+                <div class="footer-logo">
+                    <img src="assets/images/branding/logo.png" alt="Cité de l'amour Logo" class="logo-image">
+                </div>
+                <h2 class="footer-title">CITÉ DE L'AMOUR</h2>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Contenu principal -->
+            <div class="footer-main">
+                <!-- Section gauche - Restons connectés -->
+                <div class="footer-newsletter">
+                    <h3 class="footer-section-title">RESTONS CONNECTÉS</h3>
+                </div>
+
+                <!-- Colonnes de liens -->
+                <div class="footer-links-grid">
+                    <div class="footer-column">
+                        <h3>L'ÉGLISE</h3>
+                        <a href="commencer-ici.html">Commencer ici</a>
+                        <a href="index.html#vision">Notre vision</a>
+                        <a href="index.html#evenements">Nos événements</a>
+                        <a href="index.html#programs">Nos programmes</a>
+                    </div>
+                    <div class="footer-column">
+                        <h3>DÉPARTEMENTS</h3>
+                        <a href="departement-jeunes-adultes.html">Jeunes adultes</a>
+                        <a href="departement-hommes.html">Hommes</a>
+                        <a href="departement-femmes.html">Femmes</a>
+                        <a href="departement-ados.html">Ados</a>
+                        <a href="departement-juniors.html">Juniors</a>
+                        <a href="departement-chorale.html">Groupe de louange</a>
+                        <a href="departement-intercession.html">Intercession</a>
+                        <a href="departement-evangelisation.html">Évangélisation</a>
+                        <a href="departement-medias.html">Médias</a>
+                    </div>
+                    <div class="footer-column">
+                        <h3>S'IMPLIQUER</h3>
+                        <a href="se-joindre.html">Se joindre à nous</a>
+                        <a href="faire_un_don.html">Faire un don</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adresse -->
+            <div class="footer-address-section">
+                <div class="footer-address">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=727%20Avenue%20Royale%2C%20Qu%C3%A9bec%2C%20QC%20G1E%201Z1">727, avenue Royale<br>Québec, QC G1E 1Z1</a>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <!-- Slogan -->
+            <div class="footer-slogan-section">
+                <p class="footer-slogan">Cité de l'Amour – Là où l'amour transforme des vies</p>
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p class="footer-copyright">&copy; 2025 CITÉ DE L'AMOUR</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <div class="footer-social">
+                        <a href="https://www.youtube.com/@lacitedelamour?si=c95knlQON0_hjLZd" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/citedelamour?igsh=MTJ5eHZlYWY4YWcxaw==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1KYkeJiemi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@citedelamour?_r=1&_t=ZS-92ZyAVWSCTR" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="assets/js/site.js"></script>
+</body>
+</html>
+
+

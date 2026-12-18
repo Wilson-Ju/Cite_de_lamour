@@ -1,0 +1,11 @@
+.event-detail { background: #fbf6ef; color: #352027; padding-block: clamp(2rem, 5vw, 4.5rem); }
+.event-detail-inner { width: min(100% - 2.5rem, 1160px); margin: 0 auto; }
+.event-detail-back { color: #732637; font-weight: 700; display: inline-block; margin-bottom: 1.5rem; text-underline-offset: .2em; }
+.event-detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 5vw, 4.5rem); }
+.event-detail-poster { background: #e7d4cb; border-radius: 1rem; overflow: hidden; }
+.event-detail-poster img { display: block; width: 100%; height: auto; max-height: 780px; object-fit: contain; }
+.event-detail h1 { font: 700 clamp(2rem, 5vw, 4rem)/1.07 Georgia, 'Times New Roman', serif; overflow-wrap: anywhere; margin: 0 0 1.2rem; letter-spacing: -.035em; }
+.event-detail-date { color: #732637; font-weight: 700; display: block; margin-bottom: 1.5rem; font-size: clamp(1rem, 2vw, 1.25rem); }
+.event-detail-description { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 1.1rem; line-height: 1.65; }
+.event-detail-grid:not(:has(.event-detail-poster)) { grid-template-columns: minmax(0, 720px); }
+@media (max-width: 760px) { .event-detail-grid { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,256 @@
+/* =========================================================
+   Styles pour page du conseil pastoral - Marron harmonisÃ©
+========================================================= */
+
+.page-pastoral .department-hero {
+    background: var(--color-brown);
+    padding: 10rem 0 6rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.page-pastoral .department-hero .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 150px;
+    color: #b5acac;
+    opacity: 0.5;
+}
+
+.page-pastoral .department-hero .section-title-hero {
+    margin-top: -100px;
+    font-family: "Cal Sans", sans-serif;
+    font-style: normal;
+    font-size: 6rem;
+    line-height: 8rem;
+    color: #ffffff;
+    z-index: 2;
+}
+
+.page-pastoral .department-hero .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    max-width: 720px;
+    text-align: justify;
+}
+
+/* =========================================================
+   Sections gÃ©nÃ©rales
+========================================================= */
+
+.page-pastoral .department-main,
+.page-pastoral .department-leaders,
+.page-pastoral .department-vision,
+.page-pastoral .department-eligibility,
+.page-pastoral .department-join {
+    background: #ffffff;
+}
+
+.page-pastoral .department-activities {
+    background: #4B6070;
+}
+
+/* =========================================================
+   Labels manuscrits
+========================================================= */
+
+.page-pastoral .department-main .section-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 95px;
+    color: #b5acac;
+    opacity: 0.7;
+}
+
+.page-pastoral .department-leaders .section-label {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    color: #4a4a4a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    opacity: 1 !important;
+}
+
+.page-pastoral .activity-image {
+    height: 650px !important;
+    min-height: 650px;
+}
+
+.page-pastoral .activity-image img {
+    object-fit: cover;
+    object-position: center 30% !important;
+}
+
+/* =========================================================
+   Titres & textes
+========================================================= */
+
+.page-pastoral .section-title-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 80px;
+    color: var(--color-brown);
+    margin-top: -80px;
+    line-height: 4.5rem;
+}
+
+.page-pastoral .section-description {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    max-width: 700px;
+    text-align: justify;
+}
+
+.page-pastoral .section-description strong {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Leaders
+========================================================= */
+
+.page-pastoral .leader-label {
+    font-family: "Ephesis", cursive;
+    font-weight: 400;
+    font-size: 120px;
+    color: #333;
+    opacity: 0.5;
+}
+
+.page-pastoral .leader-name-large {
+    font-family: "Cal Sans", sans-serif;
+    font-weight: 900;
+    font-size: 90px;
+    color: var(--color-brown);
+    margin-top: -90px;
+}
+
+.page-pastoral .leader-role {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    color: #333;
+}
+
+.page-pastoral .department-leaders .leader-image-wrapper {
+    width: 100%;
+    height: 560px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.page-pastoral .department-leaders .leader-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* =========================================================
+   Ã‰ligibilitÃ©
+========================================================= */
+
+.page-pastoral .eligibility-list-simple {
+    margin-top: 2rem;
+}
+
+.page-pastoral .eligibility-list-simple li {
+    font-family: "Montserrat", sans-serif;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.page-pastoral .eligibility-list-simple li::before {
+    color: #8B0000;
+}
+
+.page-pastoral .eligibility-list-simple li:hover {
+    color: #8B0000;
+}
+
+/* =========================================================
+   Bouton (style pastoral conservÃ©)
+========================================================= */
+
+.page-pastoral .btn-contact-dept {
+    font-family: "Oswald", sans-serif;
+    background: #4B6070;
+    color: #ffffff;
+    border: none;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.page-pastoral .btn-contact-dept:hover {
+    background: #3a4d5a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(75, 96, 112, 0.3);
+}
+
+/* =========================================================
+   ActivitÃ©s
+========================================================= */
+
+.page-pastoral .activity-title {
+    font-family: "Cal Sans", sans-serif;
+    color: #ffffff;
+}
+
+.page-pastoral .activity-description {
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    text-align: justify;
+}
+
+.page-pastoral .pastor-profile {
+    display: grid;
+    grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 3rem);
+    max-width: 1000px;
+}
+
+.pastor-portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+.pastor-profile-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.pastor-profile-text h2 {
+    margin: .25rem 0 1rem;
+    color: var(--color-brown);
+    font-size: clamp(1.6rem, 4vw, 2.75rem);
+    line-height: 1.15;
+}
+
+.pastor-profile-text p + p {
+    margin-top: .85rem;
+}
+
+.pastor-role {
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .page-pastoral .pastor-profile {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 34rem;
+    }
+
+    .pastor-portrait {
+        max-width: 20rem;
+        margin-inline: auto;
+    }
+}
+
+

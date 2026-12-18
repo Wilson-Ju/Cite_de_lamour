@@ -1,0 +1,40 @@
+/* Point d'entree des styles du site.
+ * L'ordre des imports reproduit la cascade historique : ne pas les trier.
+ * Les regles compatibility restent chargees apres leurs styles initiaux.
+ */
+@import url("./base/foundation.css");
+@import url("./layout/header.css");
+@import url("./pages/home.css");
+@import url("./layout/footer.css");
+@import url("./pages/about.css");
+@import url("./components/navigation.css");
+@import url("./pages/departments/shared.css");
+@import url("./pages/departments/young-adults.css");
+@import url("./pages/departments/media.css");
+@import url("./pages/departments/teenagers.css");
+@import url("./pages/departments/juniors.css");
+@import url("./pages/departments/choir.css");
+@import url("./pages/departments/intercession.css");
+@import url("./pages/departments/pastoral.css");
+@import url("./pages/departments/evangelism.css");
+@import url("./components/department-sections.css");
+@import url("./pages/join.css");
+@import url("./compatibility/site-overrides.css");
+@import url("./compatibility/departments.css");
+/* Meme feuille, reappliquee ici pour conserver la cascade historique. */
+@import url("./pages/join.css");
+@import url("./pages/departments/pastoral-cards.css");
+@import url("./components/final-overrides.css");
+@import url("./base/animations.css");
+@import url("./compatibility/legacy.css");
+@import url("./components/mobile-navigation.css");
+@import url("./pages/about-effects.css");
+@import url("./pages/join-mobile.css");
+@import url("./pages/departments/mobile.css");
+@import url("./pages/new-believers.css");
+@import url("./pages/image-pages.css");
+@import url("./base/responsive.css");
+@import url("./components/event-hover.css");
+@import url("./pages/welcome.css");
+@import url("./pages/event-detail.css");
+@import url("./components/visual-sections.css");

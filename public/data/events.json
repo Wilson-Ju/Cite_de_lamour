@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "date": "25",
+        "time": "19h00",
+        "name": "Culte de célébration",
+        "description": "Rejoignez-nous pour un temps de louange et d'adoration en communauté.",
+        "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 2,
+        "date": "02",
+        "time": "20h00",
+        "name": "Étude biblique des jeunes",
+        "description": "Un temps d'étude de la Parole de Dieu adapté aux jeunes adultes.",
+        "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 3,
+        "date": "10",
+        "time": "19h30",
+        "name": "Cellule de maison",
+        "description": "Rencontre en petit groupe pour partager, prier et grandir ensemble.",
+        "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 4,
+        "date": "15",
+        "time": "18h00",
+        "name": "Rencontre Hommes/Femmes",
+        "description": "Temps de communion et d'encouragement entre frères et sœurs.",
+        "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 5,
+        "date": "20",
+        "time": "10h00",
+        "name": "École du dimanche",
+        "description": "Enseignement biblique pour les enfants de tous âges.",
+        "image": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 6,
+        "date": "28",
+        "time": "19h00",
+        "name": "Nuit de prière",
+        "description": "Un temps spécial de prière et d'intercession pour notre communauté.",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": "534e00fa1e8904cc95c14f5e",
+        "name": "Gala de fin d'année",
+        "date": "2026-12-18",
+        "time": "10h45",
+        "description": "Réunir tous les frères en Christ",
+        "image": "assets/images/evenements/44c241aacae91328811718a824c2ccc8.jpg"
+    }
+]

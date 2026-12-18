@@ -1,0 +1,164 @@
+/* DÃ©partement conseil pastoral */
+/* Import tardif ignore dans la feuille originale ; reste inactif apres extraction.
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=BBH+Bartle&family=BBH+Hegarty&family=Cal+Sans&family=Corinthia:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*/
+
+.leader-presentation {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  width: 100%;
+}
+
+/* Grille responsive des pasteurs */
+.pasteurs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem; /* RÃ©duit de 5rem Ã  3rem pour un espacement plus Ã©quilibrÃ© */
+  width: 100%;
+}
+
+/* Mobile : membres du conseil pastoral alignés verticalement, les uns après les autres */
+@media (max-width: 768px) {
+  .page-pastoral .department-leaders .leader-presentation {
+    display: block;
+    padding: 0;
+  }
+  .page-pastoral .department-leaders .leader-text-content {
+    margin-bottom: 2rem;
+  }
+  .page-pastoral .department-leaders .leader-role {
+    max-width: 14em;
+    line-height: 1.4;
+    font-size: 0.95rem;
+  }
+  .page-pastoral .department-leaders .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .pasteurs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  .pasteurs .leader-image-wrapper {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+/* Conteneur image + overlay */
+.pasteurs .leader-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+  aspect-ratio: 3 / 4;
+}
+
+.pasteurs .leader-image-wrapper:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* Ombre plus prononcÃ©e au survol */
+}
+
+/* Image : remplit tout le cadre */
+.pasteurs .leader-image-wrapper img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.pasteurs .leader-image-wrapper:hover img {
+  transform: scale(1.05); /* LÃ©gÃ¨re animation de l'image au survol */
+}
+
+/* Photo Sylvain Beal : cadrage au niveau du visage / du nom */
+.pasteurs .leader-image-wrapper.leader-sylvain-beal img {
+  object-position: center 25%;
+}
+
+/* TITRE visible en permanence */
+.pasteurs .leader-image-wrapper .leader-title {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem;
+  margin: 0; /* Supprime les marges par dÃ©faut */
+  color: #ffffff;
+  line-height: 1;
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700; /* 800 n'existe pas dans votre import Google Fonts */
+  font-size: clamp(1.25rem, 3vw, 1.75rem); /* Taille responsive */
+  text-align: left;
+  z-index: 3;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent); /* DÃ©gradÃ© plus Ã©lÃ©gant */
+  pointer-events: none; /* Ã‰vite les interfÃ©rences avec les clics */
+  /* Animation */
+  transform: translateY(0);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* Courbe d'animation amÃ©liorÃ©e */
+}
+
+/* TEXTE cachÃ© au dÃ©part */
+.pasteurs .leader-image-wrapper .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(0.875rem, 2vw, 1rem); /* Taille responsive */
+  line-height: 1.6; /* AmÃ©liore la lisibilitÃ© */
+  text-align: left;
+  z-index: 2;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.5)); /* DÃ©gradÃ© pour meilleure lisibilitÃ© */
+  pointer-events: none;
+  /* CachÃ© en bas */
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* AU SURVOL : les deux montent ENSEMBLE */
+.pasteurs .leader-image-wrapper:hover .leader-title {
+  transform: translateY(100%); /* Calcul dynamique basÃ© sur la hauteur de l'overlay */
+}
+
+.pasteurs .leader-image-wrapper:hover .overlay {
+  transform: translateY(0);
+}
+
+/*ActivitÃ©s du dÃ©partement*/
+.activity-block .activity-content .activity-text .activity-title {
+  font-size: 1.8rem;
+  color: wheat;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  font-family: 'Oswald', sans-serif;
+}
+
+.activity-block .activity-content .activity-text .activity-description {
+  font-size: 1rem;
+  color: white;
+  font-weight: 400;
+  line-height: 1.6;
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+/* Responsive : ajustements pour petits Ã©crans */
+
+
